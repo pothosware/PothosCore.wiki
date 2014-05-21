@@ -5,7 +5,7 @@ Get the dependencies
 -------------------------------------------------------------------------
 
 * CMake
-* C++ compiler
+* C++11 compiler
 * python development files for python bindings
 * jdk for java bindings
 * qt5 development files for pothos-gui
@@ -23,17 +23,12 @@ Get the source code
 
     git clone https://github.com/pothosware/pothos.git
     cd pothos
-    git submodule init
-    git submodule update
 
 
     -- UPDATING FROM EXISTING CHECKOUT --
 
     cd pothos
     git pull origin master
-    git submodule sync
-    git submodule update
-
 
 ------------------------------------------------------------------------
 Build and install
@@ -46,4 +41,22 @@ Build and install
     cmake ..
     make -j4
     sudo make install
+    sudo ldconfig #needed on debian systems
     PothosUtil --self-tests
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+Build with debug symbols
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+    cmake .. -DCMAKE_BUILD_TYPE=Debug
+
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+Custom install prefix
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+    cmake .. -DCMAKE_INSTALL_PREFIX=/opt/Pothos
