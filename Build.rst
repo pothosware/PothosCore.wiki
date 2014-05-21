@@ -29,8 +29,6 @@ Get the source code
 
     -- UPDATING FROM EXISTING CHECKOUT --
 
-::
-
     cd pothos
     git pull origin master
     git submodule sync
@@ -40,6 +38,8 @@ Get the source code
 ------------------------------------------------------------------------
 Build and install
 ------------------------------------------------------------------------
+
+::
 
     mkdir build
     cd build
