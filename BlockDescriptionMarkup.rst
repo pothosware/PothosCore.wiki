@@ -11,10 +11,11 @@ Inline markup
 
 Inline markup can be specified inside a C++ source.
 The CMake function POTHOS_MODULE_UTIL will
-parse the sources for this markup, convert the markup to JSON,
+parse the sources to find markup, convert the markup to JSON,
 and build the JSON block documentation into the module to be retrieved at runtime.
 
 ::
+
     /***********************************************************************
      * |PothosDoc The Name of the Block
      *
