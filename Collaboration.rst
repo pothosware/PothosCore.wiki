@@ -18,6 +18,7 @@ The git subtree command is used to push and pull commits to and from the compone
 Commits to the various subdirectories will be periodically pushed to the respective component repository.
 
 Read more:
+
 * http://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/
 
 Most component repositories are separable projects that can be built against the main library.
@@ -58,7 +59,7 @@ You wrote that code, you own it, and you agree to license it under the BSL 1.0.
 ------------------------------------------------------------------------
 Adding new dependencies
 ------------------------------------------------------------------------
-The overall goal is to mimize the number of external dependencies required by the core framework.
+The overall goal is to minimize the number of external dependencies required by the core framework.
 We would like to keep Pothos as easy to install as possible, even if some components may be a pain to install.
 Therefore, a new dependency is usually a cause for a new component repository.
 This avoids burdening an existing repository with new dependencies.
