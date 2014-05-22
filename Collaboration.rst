@@ -17,7 +17,12 @@ All directories in the top level repo are actually sourced from separate individ
 The git subtree command is used to push and pull commits to and from the component repositories.
 Commits to the various subdirectories will be periodically pushed to the respective component repository.
 
-Read more:
+For example, to upload commits to pothos-gui, from the top level repository run:
+::
+
+    git subtree push --prefix=pothos-gui git@github.com:pothosware/pothos-gui.git master
+
+Read more about git subtree here:
 
 * http://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/
 
