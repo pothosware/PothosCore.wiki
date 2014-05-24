@@ -1,0 +1,28 @@
+
+------------------------------------------------------------
+Data flow projects
+------------------------------------------------------------
+* IRIS - http://www.crew-project.eu/iris
+* ALOE++ - https://flexnets.github.io/aloe/
+* Orocos real time toolkit: http://www.orocos.org/rtt
+* REDHAWK SDR - https://redhawksdr.github.io/Documentation/
+* GNU Radio - http://gnuradio.org/redmine/projects/gnuradio/wiki
+* GRAS - https://github.com/guruofquality/gras
+
+------------------------------------------------------------
+Interesting
+------------------------------------------------------------
+* Technical report on C++ performance: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2002/n1396.pdf
+* Precompiled headers - http://gamesfromwithin.com/the-care-and-feeding-of-pre-compiled-headers
+
+------------------------------------------------------------
+DSP libraries
+------------------------------------------------------------
+* libfec - http://www.ka9q.net/code/fec/
+* liquid-dsp - http://liquidsdr.org/
+
+------------------------------------------------------------
+CPU Information
+------------------------------------------------------------
+* Sigar - http://sourceforge.net/projects/sigar/
+* CPUID - http://libcpuid.sourceforge.net/
