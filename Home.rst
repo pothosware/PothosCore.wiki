@@ -17,5 +17,5 @@ Components
 .. _`GUI frontend`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Python bindings`: https://github.com/pothosware/pothos-python/wiki
 .. _`Java bindings`: https://github.com/pothosware/pothos-java/wiki
-.. _`Serialization`: https://github.com/pothosware/pothos-serialization/wiki
+.. _`Serialization`: https://github.com/pothosware/pothos-serialization/blob/master/README.md
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
