@@ -1,18 +1,18 @@
+------------------------------------------------------------
+Core dependencies
+------------------------------------------------------------
+* Theron - http://www.theron-library.com/
 
-------------------------------------------------------------
-Data flow projects
-------------------------------------------------------------
-* IRIS - http://www.crew-project.eu/iris
-* ALOE++ - https://flexnets.github.io/aloe/
-* Orocos real time toolkit: http://www.orocos.org/rtt
-* REDHAWK SDR - https://redhawksdr.github.io/Documentation/
-* GNU Radio - http://gnuradio.org/redmine/projects/gnuradio/wiki
-* GRAS - https://github.com/guruofquality/gras
+  * http://www.theron-library.com/index.php?t=page&p=documentation
+* Poco - http://pocoproject.org/index.html
+
+  * http://pocoproject.org/documentation/
+* QT5 - http://qt-project.org/doc/qt-5/index.html
 
 ------------------------------------------------------------
 Interesting
 ------------------------------------------------------------
-* Technical report on C++ performance: http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2002/n1396.pdf
+* C++ performance - http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2002/n1396.pdf
 * Precompiled headers - http://gamesfromwithin.com/the-care-and-feeding-of-pre-compiled-headers
 
 ------------------------------------------------------------
@@ -26,3 +26,13 @@ CPU Information
 ------------------------------------------------------------
 * Sigar - http://sourceforge.net/projects/sigar/
 * CPUID - http://libcpuid.sourceforge.net/
+
+------------------------------------------------------------
+Data flow projects
+------------------------------------------------------------
+* IRIS - http://www.crew-project.eu/iris
+* ALOE++ - https://flexnets.github.io/aloe/
+* Orocos real time toolkit- http://www.orocos.org/rtt
+* REDHAWK SDR - https://redhawksdr.github.io/Documentation/
+* GNU Radio - http://gnuradio.org/redmine/projects/gnuradio/wiki
+* GRAS - https://github.com/guruofquality/gras
