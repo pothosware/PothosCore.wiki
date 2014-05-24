@@ -1,15 +1,15 @@
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
-| * `Pothos library`_                            | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png  |
+| `Pothos library`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png  |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
-| * `GUI frontend`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png      |
+| `GUI frontend`_                                | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png      |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
-| * `Serialization`_                             | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png  |
+| `Serialization`_                               | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/serial_small.png  |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
-| * `OpenCL support`_                            | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/opencl_small.png  |
+| `OpenCL support`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/opencl_small.png  |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
-| * `Python bindings`_                           | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/python_small.png  |
+| `Python bindings`_                             | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/python_small.png  |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
-| * `Java bindings`_                             | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/java_small.png    |
+| `Java bindings`_                               | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/java_small.png    |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
 
 .. _`Pothos library`: https://github.com/pothosware/pothos-library/wiki
