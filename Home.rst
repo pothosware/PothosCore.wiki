@@ -24,3 +24,15 @@
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
 .. _`Theron concurrency library`: http://www.theron-library.com/
 .. _`Poco development framework`: http://pocoproject.org/
+
+-----------------------------------------------------------------
+Documentation
+-----------------------------------------------------------------
+
+* `Build guide`_
+* `Blocks coding guide`_
+* `Extending serialization`_
+
+.. _`Build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
+.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+.. _`Extending serialization`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
