@@ -43,6 +43,8 @@ OSX
 * XCode for compiler tools
 * Macports for everything else
 
+----
+
 -------------------------------------------------------------------------
 Get the source code
 -------------------------------------------------------------------------
@@ -57,6 +59,8 @@ Get the source code
 
     cd pothos
     git pull origin master
+
+----
 
 ------------------------------------------------------------------------
 Build and install
