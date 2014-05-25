@@ -24,6 +24,3 @@
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
 .. _`Theron concurrency library`: http://www.theron-library.com/
 .. _`Poco development framework`: http://pocoproject.org/
-
-
-* Build guide - https://github.com/pothosware/pothos/wiki/Build
