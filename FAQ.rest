@@ -36,7 +36,7 @@ Poco is the C++ swiss army knife/utility kit.
 C++ doesn't come with an army of built-in libraries like .NET, Java, or Python.
 So for this we use Poco:
 
-* Poco is easy to build
+* Poco is easy to build and install
 * The API is clean and easy to understand
 * Poco has an extremely nice logging API
 * We also use Poco for:
@@ -46,7 +46,46 @@ So for this we use Poco:
   * JSON de/serialization
   * URI parser/formatter
   * Socket and IPv6 support
+  * Macros to identify OS and compiler
+  * Cross platform module library loader
+  * Cross platform sub-process launcher
+
+Look at what else Poco can do: http://pocoproject.org/documentation/
 
 ---------------------------------------------
 What's so special about Pothos?
 ---------------------------------------------
+
+Pothos is just another data flow scheduler in an `ecosystem of many`_.
+So why bother with Pothos? What does Pothos have that others don’t?
+
+**The Object/Proxy system**
+
+The Object/Proxy system enables the Pothos framework to deal with Objects in a programmatic way
+that enables the crossing of network and even programming language boundaries appear seamless.
+A user's IP is compiled into a module and installed on the target system:
+Its immediately available for remote access, immediately available in any language supported by the bindings.
+
+**Scheduler direct memory access**
+
+Pothos is very flexible about where scheduler memory comes from and how it is used.
+This flexibility enables the integration of DMA devices such as graphics cards, PCIe, memory mapped device nodes -- without incurring additional memory copying overhead.
+
+In addition, non-mutating blocks can be made that simply move the data from an input to an output without copying it. This enables for example, lightweight decision-based routing blocks, or blocks that seamlessly move data between messaging and stream domains.
+
+**Feature complete GUI**
+
+Every feature that is available in the API, should be present in the GUI.
+The GUI is a complete design tool,
+for creating custom IP blocks,
+for designing and deploying topologies,
+and for monitoring, measuring, and calibrating designs.
+For example: Sit at your "big" computer and deploy all or part of your design to an embedded arm board and measure the performance.
+
+**Favorable licensing**
+
+The Pothos framework is released under the a very permissive license (BSL 1.0).
+We don't want to restrict anyone from using Pothos in any way.
+Users have complete freedom to license their blocks and designs as they see fit.
+
+.. _`ecosystem of many`: https://github.com/pothosware/pothos/wiki/Links#data-flow-projects
