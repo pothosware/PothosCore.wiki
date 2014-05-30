@@ -1,6 +1,32 @@
 .. contents:: table of contents
 
 ---------------------------------------------
+What is Pothos?
+---------------------------------------------
+
+**The world is dataflow.**
+
+The lens of dataflow provides a unique perspective on data processing applications in many fields, from control systems to image processing to genetic analysis. Many common computer science problems traditionally approached using traditional methods can be effectively attacked from a dataflow perspective.
+
+Pothos is a dataflow processing platform (not a dataflow language in the traditional sense) that aims to provide platform-agnostic, widely distributed stream- and message-based data manipulation in a user-friendly way, with an intuitive GUI interface that exposes the full breadth of the platform and bindings to familiar programming languages. Pothos handles concurrency using the actor model and is capable of distributing processing to a wide variety of networked nodes. The domain between stream-based and message-based data is handled intuitively, and the same API applies largely to both.
+
+In short, Pothos is a good way to process lots of data, very quickly, using all the hardware at your disposal.
+
+---------------------------------------------
+What can I do with Pothos?
+---------------------------------------------
+
+Some applications Pothos would be a good fit for:
+
+1. Image and video processing
+2. Distributed data aggregation from remote nodes
+3. Control system prototyping or deployment
+4. Signal processing for sensors or RF
+5. Genetic linkage analysis or multiple sequence alignment
+6. Text parsing or analysis on huge datasets
+7. [insert your application here]!
+
+---------------------------------------------
 Why is C++11 a dependency?
 ---------------------------------------------
 
