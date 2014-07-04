@@ -2,6 +2,7 @@
 Documentation
 -----------------------------------------------------------------
 
+* `Features summary`_
 * `Build guide`_
 * `Doxygen docs`_
 * `Blocks coding guide`_
@@ -9,6 +10,7 @@ Documentation
 * `Contributing`_
 * `Helpful links`_
 
+.. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/index.html
 .. _`Build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
 .. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing

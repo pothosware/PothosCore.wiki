@@ -1,0 +1,68 @@
+.. contents:: Feature Summary Table of Contents
+
+------------------------------------------------------------
+Advanced buffer management
+------------------------------------------------------------
+Users can create processing blocks for various kinds of DMA devices such as DSPs, PCIe boards, and GPUs.
+These devices tend to provide their own device-allocated memory.
+Pothos supports the integration of this device memory directly with the framework
+to minimize overhead and uncessary memory copies.
+
+Details:
+
+* https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#buffer-resource-api-dma
+* https://github.com/pothosware/pothos-opencl/wiki
+
+------------------------------------------------------------
+Distributed topologies
+------------------------------------------------------------
+A interconnections of blocks can be distributed across
+multiple processes and remote hosts.
+The coding burden to the user to distibute blocks on a remote node
+is no different in practice than instantiating the block locally.
+The topology will automatically add network ingress and outgress blocks
+to the design to support the distributed topology.
+
+* https://github.com/pothosware/pothos-blocks/blob/master/TestNetworkTopology.cpp
+
+------------------------------------------------------------
+Feature-complete GUI
+------------------------------------------------------------
+Every feature available in the Pothos API is available in the PothosGui.
+With PothosGui, users can design processing topologies,
+deploy those topologies on local and remote nodes,
+monitor and debug the design,
+author new processing blocks within the GUI...
+
+* https://github.com/pothosware/pothos-gui/wiki
+
+------------------------------------------------------------
+Language bindings
+------------------------------------------------------------
+Pothos supports language bindings through its Proxy interface.
+Processing IP can be written in any language with the provided bindings.
+This IP can be connected and interfaced with in any other supported binding.
+
+Current bindings are:
+
+* https://github.com/pothosware/pothos-python/wiki
+* https://github.com/pothosware/pothos-java/wiki
+* others on the wishlist...
+
+------------------------------------------------------------
+Advanced framework APIs
+------------------------------------------------------------
+The following is a list of some of the advanced API features
+that Pothos can offer to authors of processing IP:
+
+* `Stream oriented API`_
+* `Stream metadata API`_
+* `Discrete messaging API`_
+* `Signals and slots API`_
+* `Buffer access API`_
+
+.. _`Stream oriented API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#streaming-api
+.. _`Stream metadata API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#labels-api
+.. _`Discrete messaging API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#messaging-api
+.. _`Signals and slots API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#signals-and-slots-api
+.. _`Buffer access API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#buffer-access-api
