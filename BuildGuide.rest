@@ -38,6 +38,9 @@ Windows
 
 * CMake - http://www.cmake.org/cmake/resources/software.html
 * Visual studio 2012 or later
+
+*Optional dependencies based on your needs:*
+
 * Python (2.7 and up) - https://www.python.org/downloads/windows/
 * Numpy (must match python version) - http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 * JDK - http://www.oracle.com/technetwork/java/javase/downloads/index.html
