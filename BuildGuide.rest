@@ -25,7 +25,10 @@ Ubuntu
 Recommended apt-get install instructions for Ubuntu:
 ::
 
-    sudo apt-get install libnuma-dev cmake g++ libpython-dev python-numpy openjdk-7-jdk qtbase5-dev libqt5svg5-dev
+    sudo apt-get install \
+        libnuma-dev cmake g++ \
+        libpython-dev python-numpy openjdk-7-jdk \
+        qtbase5-dev libqt5svg5-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows
