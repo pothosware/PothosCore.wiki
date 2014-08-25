@@ -1,7 +1,5 @@
 .. contents:: Build guide table of contents
 
-.. image:: http://i.imgur.com/n7WReFx.png
-
 -------------------------------------------------------------------------
 Get the dependencies
 -------------------------------------------------------------------------
@@ -22,6 +20,8 @@ If those dependencies are not available, the component does not build.
 Ubuntu
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. image:: http://i.imgur.com/rzuCBUr.png
+
 Recommended apt-get install instructions for Ubuntu:
 ::
 
@@ -30,6 +30,8 @@ Recommended apt-get install instructions for Ubuntu:
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://i.imgur.com/YAu30uL.png
 
 * CMake - http://www.cmake.org/cmake/resources/software.html
 * Visual studio 2012 or later
@@ -42,6 +44,8 @@ Windows
 OSX
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. image:: http://i.imgur.com/gLxShgE.jpg
+
 * XCode for compiler tools
 * Macports for everything else
 
@@ -50,6 +54,8 @@ OSX
 -------------------------------------------------------------------------
 Get the source code
 -------------------------------------------------------------------------
+
+.. image:: http://i.imgur.com/YImPftq.png
 
 ::
 
@@ -67,6 +73,8 @@ Get the source code
 ------------------------------------------------------------------------
 Build and install
 ------------------------------------------------------------------------
+
+.. image:: http://i.imgur.com/n7WReFx.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Unix instructions
@@ -86,6 +94,8 @@ Unix instructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows instructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: https://developer.valvesoftware.com/w/images/6/6a/Visual_studio_logo.png
 
 After configuring with CMake open a Visual studio development terminal and run:
 ::
