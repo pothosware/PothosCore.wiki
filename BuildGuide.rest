@@ -1,5 +1,7 @@
 .. contents:: Build guide table of contents
 
+.. image:: http://i.imgur.com/n7WReFx.png
+
 -------------------------------------------------------------------------
 Get the dependencies
 -------------------------------------------------------------------------
