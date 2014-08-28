@@ -37,6 +37,14 @@ author new processing blocks within the GUI...
 * https://github.com/pothosware/pothos-gui/wiki
 
 ------------------------------------------------------------
+Processing toolkits
+------------------------------------------------------------
+
+* General blocks: https://github.com/pothosware/pothos-blocks/wiki
+* OpenCL support: https://github.com/pothosware/pothos-opencl/wiki
+* others on the wishlist...
+
+------------------------------------------------------------
 Language bindings
 ------------------------------------------------------------
 Pothos supports language bindings through its Proxy interface.
