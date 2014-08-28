@@ -1,6 +1,14 @@
-Warning! Pothos is under heavy development!
+================================================
+Welcome to the Pothos project
+================================================
 
-**Project goals**
+.. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
+
+================================================
+`Features summary`_
+================================================
+
+Pothos is a feature-full dataflow programming software suite.
 
 * API to design data flows composed of modular blocks
 * Graphical interface to design, deploy, and monitor
@@ -10,17 +18,72 @@ Warning! Pothos is under heavy development!
 * Distributing across threadpools, processes, and nodes on a network
 * Minimally invasive scheduler, minimal boilerplate for custom blocks
 
-**What works now?**
+See the `Features summary`_ page for more detailed information.
 
-The core pothos-library has much work to come.
-However, its functional enough to allow users to create custom blocks,
-connect them into a topology, and execute the design.
-A topology can even coordinate blocks distributed across remote nodes.
-The best way to see whats going on in development is to take a look at the issue trackers:
+.. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 
-* https://github.com/pothosware/pothos-library/issues
-* https://github.com/pothosware/pothos-gui/issues
-* etc...
+================================================
+`Build and install`_
+================================================
+
+Pothos can be built and installed on a variety of systems including Windows, OSX, and Linux.
+See the `Build Guide`_ for dependencies and compilation instructions.
+
+.. _`Build and install`: https://github.com/pothosware/pothos/wiki/BuildGuide
+.. _`Build Guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
+
+.. image:: http://i.imgur.com/n7WReFx.png
+
+Pothos is a relatively new project. No pre-built binaries yet!
+
+================================================
+`Documentation`_
+================================================
+
+* Use the `Blocks Coding Guide`_ to create custom processing blocks to use within the Pothos Framework.
+* Checkout the `Doxygen generated documentation`_ for the Pothos Framework API.
+* `Extend serialization support`_ for custom data structures to traverse network boundaries.
+
+.. _`Documentation`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+.. _`Blocks Coding Guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+.. _`Doxygen generated documentation`: http://pothosware.github.io/pothos/index.html
+.. _`Extend serialization support`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
+
+================================================
+Component map
+================================================
+
+**Core libraries**
+
+* `Pothos library`_ and core framework API
+* `Pothos serialization`_ support library
+
+**GUI support**
+
+* `Pothos dataflow designer`_ application
+* `Pothos widgets`_ - GUI controls and monitors
+
+**Processing blocks**
+
+* `Pothos blocks`_ - core processing IP
+* `Pothos OpenCL`_ - OpenCL integration
+* more toolkits to come...
+
+**Language bindings**
+
+* `Pothos python`_ bindings
+* `Pothos java`_ bindings
+
+.. _`Pothos library`: https://github.com/pothosware/pothos-library/wiki
+.. _`Pothos serialization`: https://github.com/pothosware/pothos-serialization/wiki
+.. _`Pothos dataflow designer`: https://github.com/pothosware/pothos-gui/wiki
+.. _`Pothos widgets`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`Pothos blocks`: https://github.com/pothosware/pothos-blocks/wiki
+.. _`Pothos OpenCL`: https://github.com/pothosware/pothos-opencl/wiki
+.. _`Pothos python`: https://github.com/pothosware/pothos-python/wiki
+.. _`Pothos java`: https://github.com/pothosware/pothos-java/wiki
+
+----
 
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
 | `Pothos library`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png  |
