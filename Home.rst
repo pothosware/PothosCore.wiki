@@ -50,8 +50,10 @@ Pothos is a relatively new project. No pre-built binaries yet!
 .. _`Extend serialization support`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
 
 ================================================
-Component map
+`Component map`_
 ================================================
+
+.. _`Component map`: https://github.com/pothosware
 
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
 | **Core libraries**                                                                                                                            |
