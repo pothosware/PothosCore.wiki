@@ -53,47 +53,45 @@ Pothos is a relatively new project. No pre-built binaries yet!
 Component map
 ================================================
 
-**Core libraries**
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/serial_small.png
-* `Pothos library`_ and core framework API
-* `Pothos serialization`_ support library
-
-**GUI support**
-
-.. figure:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png
-* `Pothos dataflow designer`_ application
-* `Pothos widgets`_ - GUI controls and monitors
-
-**Processing blocks**
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/opencl_small.png
-* `Pothos blocks`_ - core processing IP
-* `Pothos OpenCL`_ - OpenCL integration
-* more toolkits to come...
-
-**Language bindings**
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/python_small.png
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/java_small.png
-* `Pothos python bindings`_
-* `Pothos java bindings`_
-
-**Support libraries**
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/theron_small.png
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/poco_small.png
-* `Theron concurrency library`_
-* `Poco development framework`_
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| **Core libraries**                                                                                                                            |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Pothos library`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png  |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Serialization`_                               | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/serial_small.png  |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| **GUI support**                                                                                                                               |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Pothos designer GUI`_                         | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png      |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Pothos widgets`_                              |                                                                                              |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| **Processing blocks**                                                                                                                         |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Pothos blocks`_                               |                                                                                              |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `OpenCL support`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/opencl_small.png  |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| **Language bindings**                                                                                                                         |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Pothos Python bindings`_                      | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/python_small.png  |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Pothos Java bindings`_                        | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/java_small.png    |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| **Support libraries**                                                                                                                         |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Theron concurrency library`_                  | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/theron_small.png  |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `Poco development framework`_                  | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/poco_small.png    |
++------------------------------------------------+----------------------------------------------------------------------------------------------+
 
 .. _`Pothos library`: https://github.com/pothosware/pothos-library/wiki
-.. _`Pothos serialization`: https://github.com/pothosware/pothos-serialization/wiki
-.. _`Pothos dataflow designer`: https://github.com/pothosware/pothos-gui/wiki
+.. _`Pothos designer GUI`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Pothos widgets`: https://github.com/pothosware/pothos-widgets/wiki
 .. _`Pothos blocks`: https://github.com/pothosware/pothos-blocks/wiki
-.. _`Pothos OpenCL`: https://github.com/pothosware/pothos-opencl/wiki
-.. _`Pothos python bindings`: https://github.com/pothosware/pothos-python/wiki
-.. _`Pothos java bindings`: https://github.com/pothosware/pothos-java/wiki
+.. _`Pothos Python bindings`: https://github.com/pothosware/pothos-python/wiki
+.. _`Pothos Java bindings`: https://github.com/pothosware/pothos-java/wiki
+.. _`Serialization`: https://github.com/pothosware/pothos-serialization/blob/master/README.md
+.. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
 .. _`Theron concurrency library`: http://www.theron-library.com/
 .. _`Poco development framework`: http://pocoproject.org/
