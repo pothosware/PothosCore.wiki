@@ -17,6 +17,8 @@
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
 | `OpenCL support`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/opencl_small.png  |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
+| `GNURadio support`_                            | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/gnuradio_small.png|
++------------------------------------------------+----------------------------------------------------------------------------------------------+
 | **Language bindings**                                                                                                                         |
 +------------------------------------------------+----------------------------------------------------------------------------------------------+
 | `Pothos Python bindings`_                      | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/python_small.png  |
@@ -38,5 +40,6 @@
 .. _`Pothos Java bindings`: https://github.com/pothosware/pothos-java/wiki
 .. _`Serialization`: https://github.com/pothosware/pothos-serialization/blob/master/README.md
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
+.. _`GNURadio support`: https://github.com/pothosware/gnuradio/wiki
 .. _`Theron concurrency library`: http://www.theron-library.com/
 .. _`Poco development framework`: http://pocoproject.org/
