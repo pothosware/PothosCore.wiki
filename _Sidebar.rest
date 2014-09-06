@@ -4,6 +4,7 @@ Documentation
 
 * `Features summary`_
 * `Build guide`_
+* `GUI Tutorial`_
 * `Doxygen docs`_
 * `Blocks coding guide`_
 * `Extending serialization`_
@@ -11,6 +12,7 @@ Documentation
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/index.html
 .. _`Build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
+.. _`GUI Tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`Extending serialization`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
 
