@@ -20,6 +20,8 @@ DSP libraries
 ------------------------------------------------------------
 * libfec - http://www.ka9q.net/code/fec/
 * liquid-dsp - http://liquidsdr.org/
+* kissFFT - http://sourceforge.net/projects/kissfft/
+* DSPFilters - https://github.com/vinniefalco/DSPFilters
 
 ------------------------------------------------------------
 CPU Information
