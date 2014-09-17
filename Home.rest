@@ -27,9 +27,13 @@ Pothos is a feature-full dataflow programming software suite.
 * Distributing across threadpools, processes, and nodes on a network
 * Minimally invasive scheduler, minimal boilerplate for custom blocks
 
-See the `Features summary`_ page for more detailed information.
+Additional information:
+
+* See the `Features summary`_ page for more detailed information.
+* See the `Roadmap features`_ page for future planned features.
 
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
+.. _`Roadmap features`: https://github.com/pothosware/pothos/wiki/Roadmap
 
 ================================================
 `Build and install`_
