@@ -10,8 +10,8 @@ Welcome to the Pothos project
 
 See the `introduction screencast`_ for a brief video tutorial on youtube.
 
-.. _`introduction screencast`: http://youtu.be/t1EXEBi9uuQ
-.. _`Video demonstration`: http://youtu.be/t1EXEBi9uuQ
+.. _`introduction screencast`: http://www.joshknows.com/download/pothos_intro_screencap.mp4
+.. _`Video demonstration`: http://www.joshknows.com/download/pothos_intro_screencap.mp4
 
 ================================================
 `Features summary`_
