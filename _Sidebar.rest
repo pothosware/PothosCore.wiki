@@ -38,12 +38,12 @@ Toolkits
 Resources
 -----------------------------------------------------------------
 
-* `Pothos services`_
+* `Contract services`_
 * `Components map`_
 * `Contributing`_
 * `Helpful links`_
 
-.. _`Pothos services`: http://pothosware.com/#services
+.. _`Contract services`: http://pothosware.com/#services
 .. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
 .. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
 .. _`Helpful links`: https://github.com/pothosware/pothos/wiki/Links
