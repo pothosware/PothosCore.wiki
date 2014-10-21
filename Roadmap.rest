@@ -2,6 +2,8 @@
 Roadmap major features
 =======================================
 
+.. contents:: Roadmap table of contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Performance metrics
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -19,6 +21,44 @@ GUI Support
 Expose live performance metrics into the graphical tool.
 Metrics could be displayed on the connection as a color or as a throughput number.
 Or add additional dock panels to enumerate and display metrics.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+Hardware demos
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+We are looking to support and demonstrate Pothos on a variety of intersting hardware platforms.
+The following is a list of planned demonstrations.
+Futher suggestions and hardware donations are welcome.
+
+--------------------
+Pothos FPGA project
+--------------------
+
+* Use the `Pothos FPGA project`_ to control a topology of processing blocks within the FPGA.
+  The connections in the topology will automatically configure the routing within the FPGA.
+  Use the topology and virtual channels to "snoop" on flows within the FPGA.
+
+* Zero-copy scheduler buffer integration to shared memory/DMA
+  flows to/from the FPGA using the custom buffer API.
+  This also implies automatic GPP ingress and outgress when FPGA blocks
+  from the `Pothos FPGA project`_ are connected to GPP blocks.
+
+.. _`Pothos FPGA project`: https://github.com/pothosware/pothos-fpga/wiki
+
+--------------------
+Zynq demo
+--------------------
+
+* Demonstrate using the GUI and framework to remotely deploy a topology onto an ARM board.
+  Using the graphical widgets to control and monitor the remote topology.
+
+* Demo buffer integration and the `Pothos FPGA project`_ on Zynq through shared memory
+
+--------------------
+PCIe demo
+--------------------
+
+* Demo buffer integration and the `Pothos FPGA project`_ through PCIe DMA.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Language bindings
