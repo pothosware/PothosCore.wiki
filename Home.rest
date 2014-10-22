@@ -58,6 +58,19 @@ See the `Build Guide`_ for dependencies and compilation instructions.
 Pothos is a relatively new project. No pre-built binaries yet!
 
 ================================================
+`Feedback`_
+================================================
+
+Feedback is critical for any open source project.
+Found a bug? Having trouble? Would a particular feature make your life easier?
+Please feel free to `contact us`_ or use the issue tracker for the `relevant toolkit`_.
+If possible, please tell us how you are using Pothos, we would love to hear it.
+
+.. _`contact us`: http://pothosware.com/#contact
+.. _`Feedback`: http://pothosware.com/#contact
+.. _`relevant toolkit`: https://github.com/pothosware
+
+================================================
 `Documentation`_
 ================================================
 
