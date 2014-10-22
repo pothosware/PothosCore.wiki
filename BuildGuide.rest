@@ -15,6 +15,7 @@ If those dependencies are not available, the component does not build.
   * and numpy as a runtime requirement
 * jdk for java bindings
 * qt5 development files for pothos-gui
+* graphviz for topology debug view
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Ubuntu
@@ -28,7 +29,8 @@ Recommended apt-get install instructions for Ubuntu:
     sudo apt-get install \
         libnuma-dev cmake g++ \
         libpython-dev python-numpy openjdk-7-jdk \
-        qtbase5-dev libqt5svg5-dev
+        qtbase5-dev libqt5svg5-dev \
+        graphviz
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows
