@@ -26,6 +26,25 @@ to the design to support the distributed topology.
 * https://github.com/pothosware/pothos-blocks/blob/master/TestNetworkTopology.cpp
 
 ------------------------------------------------------------
+User-oriented API
+------------------------------------------------------------
+
+Pothos focuses on providing a clean, simple, and well-documented API for users to create processing blocks.
+The API design is the culmination of years of experience with prior projects.
+We hope that you find the API intuitive and easy to navigate.
+For more details, examples, and descriptions, take a look at the `blocks coding guide`_. 
+
+.. _`blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+
+**Minimal boiler plate:** Coding up a new processing block and making it available to the system should be easy. We want to minimize the user's required effort and the amount of code that has to be duplicated.
+Pothos provides cmake modules to simplify building and installing custom blocks.
+Making a new block is as simple as a single C++ file and a CMake command.
+
+For an example, take a look at the creating a block example:
+
+* https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#creating-a-block
+
+------------------------------------------------------------
 Feature-complete GUI
 ------------------------------------------------------------
 Every feature available in the Pothos API is available in the PothosGui.
