@@ -2,6 +2,7 @@
 Documentation
 -----------------------------------------------------------------
 
+* `FAQ`_
 * `Intro screencast`_
 * `Features summary`_
 * `Build guide`_
@@ -10,6 +11,7 @@ Documentation
 * `Blocks coding guide`_
 * `Extending serialization`_
 
+.. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
 .. _`Intro screencast`: http://www.joshknows.com/download/pothos_intro_screencap.mp4
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/index.html
