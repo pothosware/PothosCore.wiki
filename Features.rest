@@ -39,10 +39,11 @@ author new processing blocks within the GUI...
 ------------------------------------------------------------
 Processing toolkits
 ------------------------------------------------------------
+The Pothos project includes a variety of processing toolkits including graphical plotters,
+SDR hardware support, FPGA offload support, OpenCl offload support, DSP processing, and more.
+See the `components map`_ for a list of known toolkits. 
 
-* General blocks: https://github.com/pothosware/pothos-blocks/wiki
-* OpenCL support: https://github.com/pothosware/pothos-opencl/wiki
-* others on the wishlist...
+.. _`components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
 
 ------------------------------------------------------------
 Language bindings
