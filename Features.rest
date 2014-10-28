@@ -75,3 +75,9 @@ that Pothos can offer to authors of processing IP:
 .. _`Discrete messaging API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#messaging-api
 .. _`Signals and slots API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#signals-and-slots-api
 .. _`Buffer access API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#buffer-access-api
+
+------------------------------------------------------------
+Roadmap features
+------------------------------------------------------------
+
+* https://github.com/pothosware/pothos/wiki/Roadmap
