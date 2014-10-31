@@ -13,6 +13,15 @@ The project also has a diverse set of processing and hardware support toolkits.
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
 ================================================
+Project status
+================================================
+
+Pothos is currently in a very stable pre-release state.
+The framework is solid, well tested, and ready for production use.
+The graphical tools require additional work to handle failure cases.
+We expect to tag a version 0.1.0 after additional GUI fixes.
+
+================================================
 `Video demonstration`_
 ================================================
 
