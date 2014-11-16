@@ -18,8 +18,7 @@ Project status
 
 Pothos is currently in a very stable pre-release state.
 The framework is solid, well tested, and ready for production use.
-The graphical tools require additional work to handle failure cases.
-We expect to tag a version 0.1.0 after additional GUI fixes.
+We expect to tag a version 0.1.0 after additional testing and trials.
 
 ================================================
 `Video demonstration`_
