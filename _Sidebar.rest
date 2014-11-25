@@ -13,6 +13,7 @@ Documentation
 * `GUI Tutorial`_
 * `Doxygen docs`_
 * `Blocks coding guide`_
+* `Remote control guide`_
 * `Extending serialization`_
 
 .. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
@@ -23,6 +24,7 @@ Documentation
 .. _`GUI Tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`Extending serialization`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
+.._ `Remote control guide`: https://github.com/pothosware/pothos-library/wiki/RemoteControlGuide
 
 -----------------------------------------------------------------
 Toolkits
