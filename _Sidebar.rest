@@ -24,7 +24,7 @@ Documentation
 .. _`GUI Tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`Extending serialization`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
-.._ `Remote control guide`: https://github.com/pothosware/pothos-library/wiki/RemoteControlGuide
+.. _`Remote control guide`: https://github.com/pothosware/pothos-library/wiki/RemoteControlGuide
 
 -----------------------------------------------------------------
 Toolkits
