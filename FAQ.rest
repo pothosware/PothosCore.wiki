@@ -83,7 +83,7 @@ What's so special about Pothos?
 ---------------------------------------------
 
 Pothos is just another data flow scheduler in an `ecosystem of many`_.
-So why bother with Pothos? What does Pothos have that others don’t?
+So why bother with Pothos? What does Pothos have that others don't?
 
 **The Object/Proxy system**
 
@@ -92,12 +92,16 @@ that enables the crossing of network and even programming language boundaries ap
 A user's IP is compiled into a module and installed on the target system:
 Its immediately available for remote access, immediately available in any language supported by the bindings.
 
+* Read more here: https://github.com/pothosware/pothos-library/wiki/RemoteControlGuide
+
 **Scheduler direct memory access**
 
 Pothos is very flexible about where scheduler memory comes from and how it is used.
 This flexibility enables the integration of DMA devices such as graphics cards, PCIe, memory mapped device nodes -- without incurring additional memory copying overhead.
 
 In addition, non-mutating blocks can be made that simply move the data from an input to an output without copying it. This enables for example, lightweight decision-based routing blocks, or blocks that seamlessly move data between messaging and stream domains.
+
+* Read more here: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#buffer-resource-api-dma
 
 **Feature complete GUI**
 
@@ -108,7 +112,9 @@ for designing and deploying topologies,
 and for monitoring, measuring, and calibrating designs.
 For example: Sit at your "big" computer and deploy all or part of your design to an embedded arm board and measure the performance.
 
-**Favorable licensing**
+* Read more here: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+
+**Friendly licensing**
 
 The Pothos framework is released under the a very permissive license (BSL 1.0).
 We don't want to restrict anyone from using Pothos in any way.
