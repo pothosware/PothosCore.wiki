@@ -7,7 +7,7 @@ Documentation
 -----------------------------------------------------------------
 
 * `FAQ`_
-* `Intro screencast`_
+* `Video screencasts`_
 * `Features summary`_
 * `Build guide`_
 * `GUI Tutorial`_
@@ -17,7 +17,7 @@ Documentation
 * `Extending serialization`_
 
 .. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
-.. _`Intro screencast`: http://www.joshknows.com/download/pothos_intro_screencap.mp4
+.. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/index.html
 .. _`Build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
