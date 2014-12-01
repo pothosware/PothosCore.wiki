@@ -21,7 +21,7 @@
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `SDR support`_                                 | .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png|
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `Audio support`_                               | .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/audio_small.png   |
+| `Audio support`_                               | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/audio_small.png     |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `FPGA support`_                                | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/fpga_small.png      |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
