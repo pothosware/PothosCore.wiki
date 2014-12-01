@@ -15,6 +15,7 @@ If those dependencies are not available, the component does not build.
   * and numpy as a runtime requirement
 * jdk for java bindings
 * qt5 development files for pothos-gui
+* portaudio for audio support
 * graphviz for topology debug view
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -30,6 +31,7 @@ Recommended apt-get install instructions for Ubuntu:
         libnuma-dev cmake g++ \
         libpython-dev python-numpy openjdk-7-jdk \
         qtbase5-dev libqt5svg5-dev \
+        portaudio19-dev libjack-jackd2-dev \
         graphviz
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
