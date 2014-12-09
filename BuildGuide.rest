@@ -119,7 +119,17 @@ After configuring with CMake open a Visual studio development terminal and run:
 * add C:\\Program Files\\Pothos to the %PATH%
 * open cmd and run PothosUtil.exe --self-tests
 * open cmd and run PothosGui.exe
-   
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Environment variables
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The Pothos library needs to know its installation path.
+The library is compiled with the CMAKE_INSTALL_PREFIX
+as the default search path for modules and library resources.
+However, if the library is installed to a different location other than the one it was configured with,
+the POTHOS_ROOT environment variable can be set to reflect the new installation path.
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Build with debug symbols
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
