@@ -36,6 +36,7 @@ Toolkits
 * `SDR devices`_
 * `Audio devices`_
 * `FPGA support`_
+* `Zynq support`_
 * `GNU Radio support`_
 
 .. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
@@ -44,6 +45,7 @@ Toolkits
 .. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Audio devices`: https://github.com/pothosware/pothos-audio/wiki
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
+.. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
 
 -----------------------------------------------------------------

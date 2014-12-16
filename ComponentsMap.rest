@@ -25,6 +25,8 @@
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `FPGA support`_                                | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/fpga_small.png      |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
+| `Zynq support`_                                | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/fpga_small.png      |
++------------------------------------------------+------------------------------------------------------------------------------------------------+
 | **Language bindings**                                                                                                                           |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `Pothos Python bindings`_                      | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/python_small.png    |
@@ -50,5 +52,6 @@
 .. _`SDR support`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Audio support`: https://github.com/pothosware/pothos-audio/wiki
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
+.. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
 .. _`Theron concurrency library`: http://www.theron-library.com/
 .. _`Poco development framework`: http://pocoproject.org/
