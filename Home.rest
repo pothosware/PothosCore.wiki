@@ -17,8 +17,9 @@ Project status
 ================================================
 
 Pothos is currently in a very stable pre-release state.
-The framework is solid, well tested, and ready for production use.
-We expect to tag a version 0.1.0 after additional testing and trials.
+We have a maint branch for the most stable code base,
+and a master branch gathering new features daily.
+Expect v1.0.0 tag on the maint branch soon.
 
 ================================================
 `Youtube Channel`_
