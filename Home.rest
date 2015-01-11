@@ -82,11 +82,15 @@ If possible, please tell us how you are using Pothos, we would love to hear it.
 `Documentation`_
 ================================================
 
-* Use the `Blocks Coding Guide`_ to create custom processing blocks to use within the Pothos Framework.
+* Dive into the graphical developer tools with the `Pothos GUI tutorial`_.
+* Follow the `Blocks Coding Guide`_ to create custom C++ processing blocks.
 * Checkout the `Doxygen generated documentation`_ for the Pothos Framework API.
+* `Create processing blocks in Python`_ with this example from the pothos-python wiki.
 * `Extend serialization support`_ for custom data structures to traverse network boundaries.
 
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Documentation`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`Blocks Coding Guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+.. _`create processing blocks in Python`: https://github.com/pothosware/pothos-python/wiki#a-simple-example
 .. _`Doxygen generated documentation`: http://pothosware.github.io/pothos/index.html
 .. _`Extend serialization support`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
