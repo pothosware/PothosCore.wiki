@@ -9,12 +9,12 @@ Documentation
 * `FAQ`_
 * `Video screencasts`_
 * `Features summary`_
-* `Scheduler explained`_
-* `PothosUtil Guide`_
 * `Build guide`_
 * `GUI Tutorial`_
 * `Doxygen docs`_
+* `PothosUtil Guide`_
 * `Blocks coding guide`_
+* `Scheduler explained`_
 * `Remote control guide`_
 * `Extending serialization`_
 
