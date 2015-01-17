@@ -85,6 +85,7 @@ If possible, please tell us how you are using Pothos, we would love to hear it.
 
 * Dive into the graphical developer tools with the `Pothos GUI tutorial`_.
 * Learn more about the scheduler and how it works in `Scheduler explained`_.
+* Explore the install and execute JSON topologies with the `PothosUtil Guide`_.
 * Follow the `Blocks Coding Guide`_ to create custom C++ processing blocks.
 * Checkout the `Doxygen generated documentation`_ for the Pothos Framework API.
 * `Create processing blocks in Python`_ with this example from the pothos-python wiki.
@@ -92,6 +93,7 @@ If possible, please tell us how you are using Pothos, we would love to hear it.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`Scheduler explained`: https://github.com/pothosware/pothos-library/wiki/SchedulerExplained
+.. _`PothosUtil Guide`: https://github.com/pothosware/pothos-library/wiki/PothosUtilGuide
 .. _`Documentation`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`Blocks Coding Guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`create processing blocks in Python`: https://github.com/pothosware/pothos-python/wiki#a-simple-example
