@@ -10,6 +10,7 @@ Documentation
 * `Video screencasts`_
 * `Features summary`_
 * `Scheduler explained`_
+* `PothosUtil Guide`_
 * `Build guide`_
 * `GUI Tutorial`_
 * `Doxygen docs`_
@@ -21,6 +22,7 @@ Documentation
 .. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Scheduler explained`: https://github.com/pothosware/pothos-library/wiki/SchedulerExplained
+.. _`PothosUtil Guide`: https://github.com/pothosware/pothos-library/wiki/PothosUtilGuide
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/index.html
 .. _`Build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
 .. _`GUI Tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
