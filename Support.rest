@@ -1,0 +1,10 @@
+================================================
+`Pothos users group`_
+================================================
+
+The Pothos users group is for announcements, public discussions, and software support.
+
+* Please join the `Pothos users group`_ hosted by google groups.
+* The group email address is pothos-users@googlegroups.com
+
+.. _`Pothos users group`: https://groups.google.com/d/forum/pothos-users
