@@ -88,7 +88,7 @@ Pothos is a relatively new project. No pre-built binaries yet!
 .. _`Extend serialization support`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
 
 ================================================
-`Feedback`_
+`Support`_
 ================================================
 
 Feedback is critical for any open source project.
@@ -96,6 +96,6 @@ Found a bug? Having trouble? Would a particular feature make your life easier?
 Please feel free to `contact us`_ or use the issue tracker for the `relevant toolkit`_.
 If possible, please tell us how you are using Pothos, we would love to hear it.
 
-.. _`contact us`: http://pothosware.com/#contact
-.. _`Feedback`: http://pothosware.com/#contact
+.. _`contact us`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Support`: https://github.com/pothosware/pothos/wiki/Support
 .. _`relevant toolkit`: https://github.com/pothosware
