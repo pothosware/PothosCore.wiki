@@ -3,12 +3,32 @@
 .. _`Home`: https://github.com/pothosware/pothos/wiki
 
 -----------------------------------------------------------------
-Documentation
+Resources
 -----------------------------------------------------------------
 
 * `FAQ`_
 * `Video screencasts`_
 * `Features summary`_
+* `Developer blog`_
+* `Help and support`_
+* `Contract services`_
+* `Contributing`_
+* `Helpful links`_
+
+.. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
+.. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
+.. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
+.. _`Developer blog`: http://www.joshknows.com/blog
+.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Contract services`: http://pothosware.com/#services
+.. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
+.. _`Helpful links`: https://github.com/pothosware/pothos/wiki/Links
+
+
+-----------------------------------------------------------------
+Documentation
+-----------------------------------------------------------------
+
 * `Build guide`_
 * `GUI Tutorial`_
 * `Doxygen docs`_
@@ -18,9 +38,6 @@ Documentation
 * `Remote control guide`_
 * `Extending serialization`_
 
-.. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
-.. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
-.. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Scheduler explained`: https://github.com/pothosware/pothos-library/wiki/SchedulerExplained
 .. _`PothosUtil Guide`: https://github.com/pothosware/pothos-library/wiki/PothosUtilGuide
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/index.html
@@ -34,6 +51,7 @@ Documentation
 Toolkits
 -----------------------------------------------------------------
 
+* `Components map`_
 * `General blocks`_
 * `Graphical widgets`_
 * `OpenCL support`_
@@ -43,6 +61,7 @@ Toolkits
 * `Zynq support`_
 * `GNU Radio support`_
 
+.. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
 .. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
 .. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
@@ -51,21 +70,3 @@ Toolkits
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
 .. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
-
------------------------------------------------------------------
-Resources
------------------------------------------------------------------
-
-* `Developer blog`_
-* `Help and support`_
-* `Contract services`_
-* `Components map`_
-* `Contributing`_
-* `Helpful links`_
-
-.. _`Developer blog`: http://www.joshknows.com/blog
-.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
-.. _`Contract services`: http://pothosware.com/#services
-.. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
-.. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
-.. _`Helpful links`: https://github.com/pothosware/pothos/wiki/Links
