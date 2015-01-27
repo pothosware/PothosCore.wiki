@@ -57,15 +57,15 @@ Resources
 -----------------------------------------------------------------
 
 * `Developer blog`_
+* `Help and support`_
 * `Contract services`_
 * `Components map`_
 * `Contributing`_
 * `Helpful links`_
-* `Contact us`_
 
 .. _`Developer blog`: http://www.joshknows.com/blog
+.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
 .. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
 .. _`Helpful links`: https://github.com/pothosware/pothos/wiki/Links
-.. _`Contact us`: http://pothosware.com/#contact
