@@ -9,6 +9,7 @@ Resources
 * `FAQ`_
 * `Video screencasts`_
 * `Features summary`_
+* `Versioned releases`_
 * `Developer blog`_
 * `Help and support`_
 * `Contract services`_
@@ -19,6 +20,7 @@ Resources
 .. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Developer blog`: http://www.joshknows.com/blog
+.. _`Versioned releases`: https://github.com/pothosware/pothos/wiki/Releases
 .. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
