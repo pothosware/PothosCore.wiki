@@ -52,6 +52,7 @@ See Changelogs for more details.
 Release 0.1.0 (2014-12-21)
 ==========================
 
-https://github.com/pothosware/pothos/tree/pothos-0.1.0
+* Git tag: https://github.com/pothosware/pothos/tree/pothos-0.1.0
+* Doxygen: https://pothosware.github.io/pothos/doxygen/0.1.0/
 
 This is the first public release of the Pothos software suite.
