@@ -16,10 +16,9 @@ The project also has a diverse set of processing and hardware support toolkits.
 Project status
 ================================================
 
-Pothos is currently in a very stable pre-release state.
-We have a maint branch for the most stable code base,
-and a master branch gathering new features daily.
-Expect v1.0.0 tag on the maint branch soon.
+* We have a version 0.1.0 tag: https://github.com/pothosware/pothos/wiki/Releases
+* The maint branch (pre 0.1.1) is accumulating fixes
+* The master branch (pre 0.2.0) is accumulating new features
 
 ================================================
 `Youtube Channel`_
