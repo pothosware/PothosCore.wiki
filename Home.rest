@@ -83,7 +83,7 @@ Pothos is a relatively new project. No pre-built binaries yet!
 .. _`Documentation`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`Blocks Coding Guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`create processing blocks in Python`: https://github.com/pothosware/pothos-python/wiki#a-simple-example
-.. _`Doxygen generated documentation`: http://pothosware.github.io/pothos/index.html
+.. _`Doxygen generated documentation`: http://pothosware.github.io/pothos/doxygen/
 .. _`Extend serialization support`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
 
 ================================================
