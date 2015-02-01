@@ -13,3 +13,13 @@ Or simply subscribe for regular annoucements about features and releases.
 * The group email address is pothos-users@googlegroups.com
 
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
+
+================================================
+`Contact the maintainer`_
+================================================
+
+For support issues, contacting the users' group is preferable. Other users may be able to help, and the answers will be archived publicly others to benefit from.
+However, if you still need to contact the maintainer privately or for business reasons,
+please click here: http://pothosware.com/#contact
+
+.. _`Contact the maintainer`: http://pothosware.com/#contact
