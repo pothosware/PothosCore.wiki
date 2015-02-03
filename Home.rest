@@ -16,12 +16,15 @@ The project also has a diverse set of processing and hardware support toolkits.
 Project status
 ================================================
 
-* Recent update: http://www.joshknows.com/blog/63/PothosJanuary2015StatusUpdateVideo
-* New users' group: https://github.com/pothosware/pothos/wiki/Support
-* We have a version 0.1.0 tag: https://github.com/pothosware/pothos/wiki/Releases
+* `January 2015 status update video`_
+* `There is now a Pothos users' group`_
+* `First version release tag 0.1.0`_
 * The maint branch (pre 0.1.1) is accumulating fixes
 * The master branch (pre 0.2.0) is accumulating new features
 
+.. _`January 2015 status update video`: http://www.joshknows.com/blog/63/PothosJanuary2015StatusUpdateVideo
+.. _`There is now a Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
+.. _`First version release tag 0.1.0`: https://github.com/pothosware/pothos/wiki/Releases
 ================================================
 `Features summary`_
 ================================================
