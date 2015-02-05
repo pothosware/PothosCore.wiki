@@ -25,6 +25,31 @@ Project status
 .. _`January 2015 status update video`: http://www.joshknows.com/blog/63/PothosJanuary2015StatusUpdateVideo
 .. _`There is now a Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
 .. _`First version release tag 0.1.0`: https://github.com/pothosware/pothos/wiki/Releases
+
+================================================
+Available toolkits
+================================================
+
+* `Components map`_
+* `General blocks`_
+* `Graphical widgets`_
+* `OpenCL support`_
+* `SDR devices`_
+* `Audio devices`_
+* `FPGA support`_
+* `Zynq support`_
+* `GNU Radio support`_
+
+.. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
+.. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
+.. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
+.. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Audio devices`: https://github.com/pothosware/pothos-audio/wiki
+.. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
+.. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
+.. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
+
 ================================================
 `Features summary`_
 ================================================
@@ -60,6 +85,30 @@ See the `Build Guide`_ for dependencies and compilation instructions.
 .. image:: http://i.imgur.com/n7WReFx.png
 
 Pothos is a relatively new project. No pre-built binaries yet!
+
+================================================
+Project resources
+================================================
+
+* `FAQ`_
+* `Video screencasts`_
+* `Features summary`_
+* `Versioned releases`_
+* `Developer blog`_
+* `Help and support`_
+* `Contract services`_
+* `Contributing`_
+* `Helpful links`_
+
+.. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
+.. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
+.. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
+.. _`Developer blog`: http://www.joshknows.com/blog
+.. _`Versioned releases`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Contract services`: http://pothosware.com/#services
+.. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
+.. _`Helpful links`: https://github.com/pothosware/pothos/wiki/Links
 
 ================================================
 `Documentation`_
