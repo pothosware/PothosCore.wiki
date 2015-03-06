@@ -78,13 +78,16 @@ Additional information:
 
 Pothos can be built and installed on a variety of systems including Windows, OSX, and Linux.
 See the `Build Guide`_ for dependencies and compilation instructions.
+We have limited pre-built binaries available on the `Releases page`_.
+If you would like get involved with providing distribution binaries,
+please `contact us`_.
 
 .. _`Build and install`: https://github.com/pothosware/pothos/wiki/BuildGuide
 .. _`Build Guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
+.. _`Releases page`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`contact us`: https://github.com/pothosware/pothos/wiki/Support
 
 .. image:: http://i.imgur.com/n7WReFx.png
-
-Pothos is a relatively new project. No pre-built binaries yet!
 
 ================================================
 Project resources
