@@ -29,6 +29,14 @@ Click on one of the changelogs below to see the changes for a given project.
 .. _`Pothos Widgets Toolkit`: https://github.com/pothosware/pothos-widgets/blob/master/Changelog.txt
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Binary installers
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* **openSUSE**: https://build.opensuse.org/project/show/home:mnhauke:sdr
+
+Contact us to get involved and help provide binary installers for other OS and distros.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Versioned releases
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
