@@ -18,7 +18,7 @@ Or simply subscribe for regular annoucements about features and releases.
 IRC Chat on freenode
 ================================================
 
-* Join the user's chat: #pothos on Freenode
+* Join the users' chat: #pothos on Freenode
 
 ================================================
 `Contact the maintainer`_
