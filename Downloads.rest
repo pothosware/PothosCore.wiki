@@ -1,0 +1,13 @@
+================================================
+Downloads and binary installers
+================================================
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+openSUSE package repository
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://www.freetechie.com/blog/wp-content/uploads/2010/01/opensuse_logo_300x200.jpg
+
+This repository contains packages for a variety of software in the SDR ecosystem including Pothos and SoapySDR. Special thanks to Martin Hauke for maintaining this repository:
+
+* https://build.opensuse.org/project/show/home:mnhauke:sdr
