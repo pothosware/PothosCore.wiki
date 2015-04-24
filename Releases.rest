@@ -32,9 +32,8 @@ Click on one of the changelogs below to see the changes for a given project.
 Binary installers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* **openSUSE**: https://build.opensuse.org/project/show/home:mnhauke:sdr
-
-Contact us to get involved and help provide binary installers for other OS and distros.
+Check out our Downloads wiki page:
+https://github.com/pothosware/pothos/wiki/Downloads
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Versioned releases
