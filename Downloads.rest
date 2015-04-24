@@ -8,6 +8,16 @@ openSUSE package repository
 
 .. image:: http://www.freetechie.com/blog/wp-content/uploads/2010/01/opensuse_logo_300x200.jpg
 
-This repository contains packages for a variety of software in the SDR ecosystem including Pothos and SoapySDR. Special thanks to Martin Hauke for maintaining this repository:
+This openSUSE repository contains packages for a variety of software in the SDR ecosystem including Pothos and SoapySDR. Special thanks to Martin Hauke for maintaining this repository:
 
 * https://build.opensuse.org/project/show/home:mnhauke:sdr
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Pothos SDR environment for windows
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://i.imgur.com/agkIDQR.png
+
+The Pothos SDR environment for windows is a pre-built package of Pothos and SoapySDR along with a number of hardware drivers and the GNU Radio toolkit.
+
+* TODO
