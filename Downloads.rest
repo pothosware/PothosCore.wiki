@@ -6,9 +6,9 @@ Downloads and binary installers
 Ubuntu package repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://i.imgur.com/H8nShHE.png
+.. image:: http://i.imgur.com/m6ihRGz.png
 
-** work in progress, not ready yet**
+**work in progress, not ready yet**
 
 This Ubuntu PPA contains packages for Pothos, SoapySDR, a variety of SDR device drivers, and various Pothos toolkits.
 
