@@ -10,6 +10,7 @@ Resources
 * `Video screencasts`_
 * `Features summary`_
 * `Versioned releases`_
+* `Binary downloads`_
 * `Developer blog`_
 * `Help and support`_
 * `Contract services`_
@@ -21,6 +22,7 @@ Resources
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Developer blog`: http://www.joshknows.com/blog
 .. _`Versioned releases`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`Binary downloads`: https://github.com/pothosware/pothos/wiki/Downloads
 .. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
