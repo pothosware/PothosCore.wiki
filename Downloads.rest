@@ -16,7 +16,7 @@ This openSUSE repository contains packages for a variety of software in the SDR 
 Pothos SDR environment for windows
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://i.imgur.com/agkIDQR.png
+.. image:: http://i.imgur.com/Ce24OeT.png
 
 The Pothos SDR environment for windows is a pre-built package of Pothos and SoapySDR along with a number of hardware drivers and the GNU Radio toolkit.
 
