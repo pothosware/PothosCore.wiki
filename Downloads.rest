@@ -23,7 +23,7 @@ This openSUSE repository contains packages for a variety of software in the SDR 
 * https://build.opensuse.org/project/show/home:mnhauke:sdr
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Pothos SDR environment for windows
+Windows Pothos SDR environment
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://i.imgur.com/Ce24OeT.png
