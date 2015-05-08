@@ -16,6 +16,14 @@ Read more on the `project overview page`_.
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
 ================================================
+Getting started
+================================================
+
+Get the Pothos development environment up and running with the `getting started guide`_.
+
+.. _`getting started guide`: https://github.com/pothosware/pothos/wiki/GettingStarted
+
+================================================
 Project status
 ================================================
 
