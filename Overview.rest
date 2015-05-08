@@ -55,7 +55,7 @@ and several toolkits with signal processing blocks.
 * The `GNU Radio support toolkit`_ allows GNU Radio
   DSP blocks to hook into the Pothos framework.
   GNU Radio blocks are usable from within the Pothos API and the Pothos GUI.
-  This branch of GNU Radio is done in such a way that
+  This branch of GNU Radio is implemented in such a way that
   it will not interfere with normal GNU Radio operation.
 
 * The `pothos-blocks toolkit`_ provides higher level blocks that operate on packet-based data for implementing a communication MAC layer and re-transmission.
