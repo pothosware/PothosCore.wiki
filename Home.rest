@@ -9,6 +9,9 @@ The Pothos framework API is sleek and smart,
 enabling users to quickly create custom processing blocks with minimal boiler-plate.
 Processing blocks can support compuational offload and integration with DMA devices.
 The project also has a diverse set of processing and hardware support toolkits.
+See `project overview`_.
+
+.. _`project overview`: https://github.com/pothosware/pothos/wiki/Overview
 
 .. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
 
@@ -93,6 +96,7 @@ please `contact us`_.
 Project resources
 ================================================
 
+* `Overview`_
 * `FAQ`_
 * `Video screencasts`_
 * `Features summary`_
@@ -104,6 +108,7 @@ Project resources
 * `Contributing`_
 * `Helpful links`_
 
+.. _`Overview`: https://github.com/pothosware/pothos/wiki/Overview
 .. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
 .. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
