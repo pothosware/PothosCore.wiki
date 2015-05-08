@@ -41,10 +41,31 @@ To support SDR, Pothos has a toolkit for interfacing with SDR hardware,
 a toolkit with live signal-analysis plotters,
 and several toolkits with signal processing blocks.
 
-* The `pothos-sdr toolkit`_ provides source and sink blocks for interfacing with sample streams from SDR hardware. The blocks support advanced timing and burst features,
-and hook into the framework's signals and slots system to support message-oriented control. By using `Soapy SDR`_, the SDR interface blocks are vendor neutral, and can be adapted to most available hardware.
+* The `pothos-sdr toolkit`_ provides source and sink blocks
+  for interfacing with sample streams from SDR hardware.
+  The blocks support advanced timing and burst features,
+  and hook into the framework's signals and slots system to support message-oriented control.
+  Through `Soapy SDR`_, the SDR interface blocks can be adapted to most available hardware.
 
-* `Soapy SDR`_ goes above and beyond simply being a interface for the pothos-sdr toolkit. Its a compatibility later for various SDR APIs and frameworks, a general-purpose abstraction API for SDR devices, and an easy way for new devices to enter into the SDR ecosystem.
+* `Soapy SDR`_ goes above and beyond simply being a interface for the pothos-sdr toolkit.
+  Its a compatibility later for various SDR APIs and frameworks,
+  a general-purpose abstraction API for SDR devices,
+  and an easy way for new devices to enter into the SDR ecosystem.
+
+* The `GNU Radio support toolkit`_ allows GNU Radio
+  DSP blocks to hook into the Pothos framework.
+  GNU Radio blocks are usable from within the Pothos API and the Pothos GUI.
+  This branch of GNU Radio is done in such a way that
+  it will not interfere with normal GNU Radio operation.
+
+* The `pothos-blocks toolkit`_ provides higher level blocks that operate on packet-based data for implementing a communication MAC layer and re-transmission.
+
+* The `pothos-widgets toolkit`_ provides live signal-analysis plotters based on the Qwt library.
+  These plotters can be used from within the Pothos GUI tool
+  or instantiated in an external application.
 
 .. _`pothos-sdr toolkit`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Soapy SDR`: https://github.com/pothosware/SoapySDR/wiki
+.. _`GNU Radio support toolkit`: https://github.com/pothosware/gnuradio/wiki
+.. _`pothos-blocks toolkit`: https://github.com/pothosware/pothos-blocks/wiki
+.. _`pothos-widgets toolkit`: https://github.com/pothosware/pothos-widgets/wiki
