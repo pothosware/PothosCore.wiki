@@ -6,7 +6,7 @@
 Resources
 -----------------------------------------------------------------
 
-* `Overview`_
+* `Project overview`_
 * `FAQ`_
 * `Video screencasts`_
 * `Features summary`_
@@ -18,7 +18,7 @@ Resources
 * `Contributing`_
 * `Helpful links`_
 
-.. _`Overview`: https://github.com/pothosware/pothos/wiki/Overview
+.. _`Project overview`: https://github.com/pothosware/pothos/wiki/Overview
 .. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
 .. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
