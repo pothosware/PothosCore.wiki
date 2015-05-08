@@ -37,3 +37,14 @@ SDR support
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Software defined radio (SDR) is one of the major use-cases for Pothos.
+To support SDR, Pothos has a toolkit for interfacing with SDR hardware,
+a toolkit with live signal-analysis plotters,
+and several toolkits with signal processing blocks.
+
+* The `pothos-sdr toolkit`_ provides source and sink blocks for interfacing with sample streams from SDR hardware. The blocks support advanced timing and burst features,
+and hook into the framework's signals and slots system to support message-oriented control. By using `Soapy SDR`_, the SDR interface blocks are vendor neutral, and can be adapted to most available hardware.
+
+* `Soapy SDR`_ goes above and beyond simply being a interface for the pothos-sdr toolkit. Its a compatibility later for various SDR APIs and frameworks, a general-purpose abstraction API for SDR devices, and an easy way for new devices to enter into the SDR ecosystem.
+
+.. _`pothos-sdr toolkit`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Soapy SDR`: https://github.com/pothosware/SoapySDR/wiki
