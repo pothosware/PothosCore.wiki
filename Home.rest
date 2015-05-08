@@ -99,6 +99,7 @@ Project resources
 ================================================
 
 * `Project overview`_
+* `Getting started`_
 * `FAQ`_
 * `Video screencasts`_
 * `Features summary`_
@@ -111,6 +112,7 @@ Project resources
 * `Helpful links`_
 
 .. _`Project overview`: https://github.com/pothosware/pothos/wiki/Overview
+.. _`Getting started`: https://github.com/pothosware/pothos/wiki/GettingStarted
 .. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
 .. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
