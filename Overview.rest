@@ -69,3 +69,11 @@ and several toolkits with signal processing blocks.
 .. _`GNU Radio support toolkit`: https://github.com/pothosware/gnuradio/wiki
 .. _`pothos-blocks toolkit`: https://github.com/pothosware/pothos-blocks/wiki
 .. _`pothos-widgets toolkit`: https://github.com/pothosware/pothos-widgets/wiki
+
+^^^^^^^^^^^^^^^^^^^^^^^^^
+Getting started
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Get the Pothos development environment up and running with the `getting started guide`_.
+
+.. _`getting started guide`: https://github.com/pothosware/pothos/wiki/GettingStarted
