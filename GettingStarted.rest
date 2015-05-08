@@ -41,8 +41,8 @@ Source install
   As always, check with the manufacturer for more details.
 
 * The next step is to install Soapy SDR.
- Soapy SDR is a device abstraction layer that allows Pothos to interface with your hardware.
- Follow the `build guide for Soapy SDR`_.
+  Soapy SDR is a device abstraction layer that allows Pothos to interface with your hardware.
+  Follow the `build guide for Soapy SDR`_.
 
 * Now we can install Pothos from the main repository.
   The main repository is a super project with multiple toolkits and graphics included.
@@ -56,5 +56,53 @@ Source install
 .. _`GNU Radio build instructions`: https://github.com/pothosware/gnuradio/wiki#installation
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Learn
+Tutorials
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+#######################
+Pothos GUI tutorial
+#######################
+
+The Pothos GUI is a graphical tool for creating designs of interconnected processing blocks.
+Designs can be debugged live with graphical control and plotter widgets.
+Checkout the `Pothos GUI tutorial`_ to learn about instantiating and connecting blocks,
+inserting graphical widgets, and much more.
+
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+
+#######################
+C++ processing blocks
+#######################
+
+Users can create processing blocks in C++ that will be usable
+from the framework APIs and within the Pothos GUI.
+The `Blocks coding guide`_ will guide you through creating a block and compilation scripts,
+and goes into intricate detail about using the Pothos Framework API.
+
+.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+
+#######################
+Python processing blocks
+#######################
+
+In addition, users can create and use blocks written in the Python programming language.
+Read more about creating Python processing blocks on the `Python toolkit wiki`_.
+
+**Additional dependencies:** The development environment comes pre-built with python bindings,
+however in addition to the compiler, users must install `Python 3.4`_ and `numpy`_.
+Make sure to choose the 64-bit Python 3.4 installers both Python and numpy.
+The wheel installation file for numpy can be installed with the Python pip utility.
+
+.. _`Python 3.4`: https://www.python.org/downloads/
+.. _`numpy`: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+.. _`Python toolkit wiki`: https://github.com/pothosware/pothos-python/wiki
+
+#######################
+Hardware support modules
+#######################
+
+SDR Devices are supported through the `Soapy SDR abstraction library`_.
+Supporting a new device is a matter of creating a plugin module in C++ that bridges calls from the device driver to abstraction calls in Soapy SDR. Read more about the `Soapy SDR driver API`_.
+
+.. _`Soapy SDR abstraction library`: https://github.com/pothosware/SoapySDR/wiki
+.. _`Soapy SDR driver API`: https://github.com/pothosware/SoapySDR/wiki#driver-api
