@@ -35,7 +35,25 @@ and other software components from source -- based on development needs.
 Source install
 #######################
 
-* TODO
+* First, if you have an SDR device that you are interested in using with Pothos,
+  you must install the driver for this device.
+  Drivers may be available from your operating system's package manager.
+  As always, check with the manufacturer for more details.
+
+* The next step is to install Soapy SDR.
+ Soapy SDR is a device abstraction layer that allows Pothos to interface with your hardware.
+ Follow the `build guide for Soapy SDR`_.
+
+* Now we can install Pothos from the main repository.
+  The main repository is a super project with multiple toolkits and graphics included.
+  Follow the `build guide for Pothos`_.
+
+* GNU Radio support is an add-on toolkit for users interested in its DSP block set.
+  Follow these `GNU Radio build instructions`_ to install GNU Radio and Pothos bindings.
+
+.. _`build guide for Soapy SDR`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
+.. _`build guide for Pothos`: https://github.com/pothosware/pothos/wiki/BuildGuide
+.. _`GNU Radio build instructions`: https://github.com/pothosware/gnuradio/wiki#installation
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Learn
