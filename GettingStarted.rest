@@ -9,6 +9,8 @@ Learn more about Pothos and its capabilities on the `overview wiki page`_.
 
 .. _`overview wiki page`: https://github.com/pothosware/pothos/wiki/Overview
 
+.. contents:: Getting started table of contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Obtain the software
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -88,13 +90,6 @@ Python processing blocks
 In addition, users can create and use blocks written in the Python programming language.
 Read more about creating Python processing blocks on the `Python toolkit wiki`_.
 
-**Additional dependencies:** The development environment comes pre-built with python bindings,
-however in addition to the compiler, users must install `Python 3.4`_ and `numpy`_.
-Make sure to choose the 64-bit Python 3.4 installers both Python and numpy.
-The wheel installation file for numpy can be installed with the Python pip utility.
-
-.. _`Python 3.4`: https://www.python.org/downloads/
-.. _`numpy`: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 .. _`Python toolkit wiki`: https://github.com/pothosware/pothos-python/wiki
 
 #######################
