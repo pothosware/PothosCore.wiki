@@ -30,4 +30,10 @@ Windows Pothos SDR environment
 
 The Pothos SDR development environment contains pre-built windows binaries of Pothos and SoapySDR along with a number of hardware drivers and the GNU Radio toolkit.
 
+Follow the tutorial steps:
+
 * https://github.com/pothosware/PothosSDR/wiki
+
+Or go direct to downloads:
+
+* http://downloads.myriadrf.org/builds/PothosSDR/
