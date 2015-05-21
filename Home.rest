@@ -110,6 +110,7 @@ Project resources
 * `Getting started`_
 * `FAQ`_
 * `Video screencasts`_
+* `Demo applications`_
 * `Features summary`_
 * `Versioned releases`_
 * `Binary downloads`_
@@ -123,6 +124,7 @@ Project resources
 .. _`Getting started`: https://github.com/pothosware/pothos/wiki/GettingStarted
 .. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
 .. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
+.. _`Demo applications`: https://github.com/pothosware/pothos-demos/wiki
 .. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
 .. _`Developer blog`: http://www.joshknows.com/blog
 .. _`Versioned releases`: https://github.com/pothosware/pothos/wiki/Releases
