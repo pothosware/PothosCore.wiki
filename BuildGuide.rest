@@ -75,6 +75,8 @@ Get the source code
     git clone https://github.com/pothosware/pothos.git
     cd pothos
 
+    #for in-tree build of poco dependency library
+    git submodule init && git submodule update
 
     -- UPDATING FROM EXISTING CHECKOUT --
 
