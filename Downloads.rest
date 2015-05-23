@@ -8,10 +8,15 @@ Ubuntu package repository
 
 .. image:: http://i.imgur.com/m6ihRGz.png
 
-**work in progress, not ready yet**
+This Ubuntu PPA contains packages for Pothos, SoapySDR, a variety of SDR device drivers, and various Pothos toolkits. The PPA supports Trusty (14.04 LTS), Utopic (14.10), and Vivid (15.04) releases of Ubuntu.
 
-This Ubuntu PPA contains packages for Pothos, SoapySDR, a variety of SDR device drivers, and various Pothos toolkits.
+Add the PPA to your system
+::
 
+    sudo add-apt-repository -y ppa:guruofquality/pothos
+    sudo apt-get update
+
+* TODO install instructions -- work in progress
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 openSUSE package repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
