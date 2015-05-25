@@ -14,6 +14,7 @@ recent releases of SDR device drivers, and various Pothos toolkits.
 In the future, there will be separate repositories for snapshots and releases.
 
 The PPA supports the following Ubuntu releases:
+
 * Trusty (14.04 LTS)
 * Utopic (14.10)
 * Vivid (15.04)
