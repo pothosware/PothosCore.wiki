@@ -12,13 +12,41 @@ This Ubuntu PPA contains packages for Pothos, SoapySDR, a variety of SDR device 
 
 * https://launchpad.net/~guruofquality/+archive/ubuntu/pothos/+packages
 
-Add the PPA to your system
+Add the PPA to your system.
+This PPA contains pre-release SNAPSHOTS of Soapy SDR and Pothos.
+In the future, there will be separate repositories for snapshots and releases.
 ::
 
     sudo add-apt-repository -y ppa:guruofquality/pothos
     sudo apt-get update
 
-* TODO install instructions -- work in progress
+Install Pothos with GUI tools and all official toolkits:
+::
+
+    sudo apt-get install pothos-all
+
+Using an SDR device? Install Soapy SDR and support for your hardware.
+::
+
+    sudo apt-get install soapysdr python-soapysdr python-numpy
+
+    #rtl sdr support:
+    sudo apt-get install soapyosmo-rtlsdr
+
+    #blade rf support:
+    sudo apt-get install bladerf soapyosmo-bladerf
+
+    #hack rf support:
+    sudo apt-get install hackrf soapyosmo-hackrf
+
+    #usrp support:
+    sudo apt-get install uhd uhd-soapysdr soapysdr-uhd
+
+Developing with Pothos or Soapy SDR?
+::
+
+    sudo apt-get install libpoco-dev-min libpothos-dev libsoapysdr-dev
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 openSUSE package repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
