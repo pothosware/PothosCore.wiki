@@ -25,8 +25,8 @@ In the future, there will be separate repositories for snapshots and releases.
 
     sudo apt-get install pothos-all
 
-**Using an SDR device?**
-Install Soapy SDR and support for your hardware:
+**Using SDR hardware?**
+Install Soapy SDR and support drivers for your hardware:
 ::
 
     #runtime files and python language bindings
