@@ -8,19 +8,20 @@ Ubuntu package repository
 
 .. image:: http://i.imgur.com/m6ihRGz.png
 
-The `Pothos Ubuntu PPA`_ contains deb packages for Pothos, SoapySDR, a variety of SDR device drivers, and various Pothos toolkits. The PPA supports Trusty (14.04 LTS), Utopic (14.10), and Vivid (15.04) releases of Ubuntu.
+The `Pothos Ubuntu PPA`_ contains deb packages for Pothos, SoapySDR, recent releases of SDR device drivers, and various Pothos toolkits. The PPA supports Trusty (14.04 LTS), Utopic (14.10), and Vivid (15.04) releases of Ubuntu.
+
+**Note:** This PPA contains pre-release SNAPSHOTS of Soapy SDR and Pothos.
+In the future, there will be separate repositories for snapshots and releases.
 
 .. _`Pothos Ubuntu PPA`: https://launchpad.net/~guruofquality/+archive/ubuntu/pothos/+packages
 
-**Add the Pothos PPA to your Ubuntu system.**
-This PPA contains pre-release SNAPSHOTS of Soapy SDR and Pothos.
-In the future, there will be separate repositories for snapshots and releases.
+**Add the Pothos PPA to your Ubuntu system:**
 ::
 
     sudo add-apt-repository -y ppa:guruofquality/pothos
     sudo apt-get update
 
-**Install Pothos with GUI tools and all official toolkits**:
+**Install Pothos with GUI tools and all official toolkits:**
 ::
 
     sudo apt-get install pothos-all
