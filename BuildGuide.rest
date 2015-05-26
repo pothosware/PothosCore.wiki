@@ -37,6 +37,11 @@ Recommended apt-get install instructions for Ubuntu:
         portaudio19-dev libjack-jackd2-dev \
         graphviz
 
+    #save some time and get poco from our PPA
+    sudo add-apt-repository -y ppa:guruofquality/pothos
+    sudo apt-get update
+    sudo apt-get install libpoco-dev-min
+
 Even if you are building Pothos from source, you may still want to install some of the build dependencies from our PPA:
 ::
 
