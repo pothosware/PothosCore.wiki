@@ -59,6 +59,17 @@ Install development packages:
 
     sudo apt-get install libpoco-dev-min libpothos-dev libsoapysdr-dev
 
+**Testing the install.**
+Open a terminal and run:
+::
+
+    #print information about the install
+    PothosUtil --system-info
+    SoapySDRUtil --info
+
+    #run the design GUI -- there should also be a menu shortcut
+    PothosGui
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 openSUSE package repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
