@@ -2,6 +2,8 @@
 Downloads and binary installers
 ================================================
 
+.. contents:: Binary Downloads Table of Contents
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Ubuntu package repository
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
