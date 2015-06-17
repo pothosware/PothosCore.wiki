@@ -42,18 +42,18 @@ Versioned releases
 The following releases have been tagged or are branches accumulating new fixes and features pending a formal release number.
 
 ==========================
-Release 0.2.0 (pending)
+Release 0.2.0 (2015-06-17)
 ==========================
 
-This release is pending (current master branch).
-See Changelogs for more details.
+* Git tag: https://github.com/pothosware/pothos/tree/pothos-0.2.0
+* Doxygen: https://pothosware.github.io/pothos/doxygen/0.2.0/
 
 ==========================
-Release 0.1.1 (pending)
+Release 0.1.1 (2015-06-16)
 ==========================
 
-This release is pending (current maint branch).
-See Changelogs for more details.
+* Git tag: https://github.com/pothosware/pothos/tree/pothos-0.1.1
+* Doxygen: https://pothosware.github.io/pothos/doxygen/0.1.1/
 
 ==========================
 Release 0.1.0 (2014-12-21)
