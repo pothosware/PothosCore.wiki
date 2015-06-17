@@ -27,17 +27,15 @@ Get the Pothos development environment up and running with the `getting started 
 Project status
 ================================================
 
+* `Release tag 0.2.0 available`_
 * `Windows installer available`_
 * `January 2015 status update video`_
 * `There is now a Pothos users' group`_
-* `First version release tag 0.1.0`_
-* The maint branch (pre 0.1.1) is accumulating fixes
-* The master branch (pre 0.2.0) is accumulating new features
 
 .. _`Windows installer available`: https://github.com/pothosware/pothos/wiki/Downloads
 .. _`January 2015 status update video`: http://www.joshknows.com/blog/63/PothosJanuary2015StatusUpdateVideo
 .. _`There is now a Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
-.. _`First version release tag 0.1.0`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`Release tag 0.2.0 available`: https://github.com/pothosware/pothos/wiki/Releases
 
 ================================================
 Available toolkits
