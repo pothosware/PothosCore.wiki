@@ -28,11 +28,13 @@ Project status
 ================================================
 
 * `Release tag 0.2.0 available`_
+* `Ubuntu packages available`_
 * `Windows installer available`_
 * `January 2015 status update video`_
 * `There is now a Pothos users' group`_
 
 .. _`Windows installer available`: https://github.com/pothosware/pothos/wiki/Downloads
+.. _`Ubuntu package available`: https://github.com/pothosware/pothos/wiki/Downloads
 .. _`January 2015 status update video`: http://www.joshknows.com/blog/63/PothosJanuary2015StatusUpdateVideo
 .. _`There is now a Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
 .. _`Release tag 0.2.0 available`: https://github.com/pothosware/pothos/wiki/Releases
