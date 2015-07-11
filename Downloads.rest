@@ -23,10 +23,13 @@ The PPA supports the following Ubuntu releases:
 
 .. _`Pothos Ubuntu PPA`: https://launchpad.net/~guruofquality/+archive/ubuntu/pothos/+packages
 
-**Add the Pothos PPA to your Ubuntu system:**
+**Add the Pothos PPA and support libraries to your Ubuntu system:**
 ::
 
-    sudo add-apt-repository -y ppa:guruofquality/pothos
+    sudo add-apt-repository -y ppa:pothosware/framework #core framework and toolkits
+    sudo add-apt-repository -y ppa:pothosware/support #support libraries for pothos
+    sudo add-apt-repository -y ppa:myriadrf/drivers #supplies soapysdr and other drivers
+    sudo add-apt-repository -y ppa:bladerf/bladerf #needed when using bladerf devices
     sudo apt-get update
 
 **Install Pothos with GUI tools and all official toolkits:**
