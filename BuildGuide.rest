@@ -41,11 +41,13 @@ Save some time: Even if you are building Pothos from source,
 you may still want to install some of the build dependencies from our PPA:
 ::
 
-    sudo add-apt-repository -y ppa:guruofquality/pothos
+    sudo add-apt-repository -y ppa:pothosware/support
     sudo apt-get update
     sudo apt-get install libpoco-dev-min libqwt-qt5-dev
 
     #pre-packaged Soapy SDR development files
+    sudo add-apt-repository -y ppa:myriadrf/drivers
+    sudo apt-get update
     sudo apt-get install libsoapysdr-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
