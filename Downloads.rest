@@ -10,10 +10,10 @@ Ubuntu package repository
 
 .. image:: http://i.imgur.com/m6ihRGz.png
 
-The `Pothos Ubuntu PPA`_ contains deb packages for the Pothos framework and various Pothos toolkits.
+The `Pothosware Framework PPA`_ contains deb packages for the Pothos framework and various Pothos toolkits.
 Soapy SDR and a slew of hardware support drivers are provided by the `MyriadRF SDR Drivers PPA`_.
 
-The PPA supports the following Ubuntu releases:
+The PPAs support the following Ubuntu releases:
 
 * Precise (12.04 LTS) (SDR drivers only)
 * Trusty (14.04 LTS)
@@ -24,7 +24,7 @@ The PPA supports the following Ubuntu releases:
 .. _`Pothosware Framework PPA`: https://launchpad.net/~pothosware/+archive/ubuntu/framework/+packages
 .. _`MyriadRF SDR Drivers PPA`: https://launchpad.net/~myriadrf/+archive/ubuntu/drivers/+packages
 
-**Add the Pothos PPA and support libraries to your Ubuntu system:**
+**Add the following PPAs to your Ubuntu system based on your needs:**
 ::
 
     sudo add-apt-repository -y ppa:pothosware/framework #core framework and toolkits
