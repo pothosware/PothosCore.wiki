@@ -68,12 +68,12 @@ Install Soapy SDR and support drivers for your hardware:
     sudo apt-get install uhd uhd-soapysdr soapysdr-uhd
 
     #umtrx support:
-    sudo apt-get install uhd uhd-soapysdr soapysdr-uhd umtrx
+    sudo apt-get install umtrx uhd uhd-soapysdr soapysdr-uhd
 
-    #Miri SDR support
+    #miri SDR support:
     sudo apt-get install miri-sdr soapyosmo-mirisdr
 
-    #RF Space supports
+    #rf space supports:
     sudo apt-get install soapyosmo-rfspace
 
 **Developing with Pothos or Soapy SDR?**
