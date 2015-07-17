@@ -58,8 +58,7 @@ Install Soapy SDR and support drivers for your hardware:
     sudo apt-get install soapyosmo-rtlsdr
 
     #blade rf support:
-    sudo apt-get install bladerf soapyosmo-bladerf
-    #newer bladerf module: sudo apt-get install bladerf soapy-bladerf
+    sudo apt-get install bladerf soapy-bladerf
 
     #hack rf support:
     sudo apt-get install hackrf soapyosmo-hackrf
