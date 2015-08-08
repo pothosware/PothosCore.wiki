@@ -83,6 +83,7 @@ Get the source code
 
 .. image:: http://i.imgur.com/YImPftq.png
 
+**First time repository clone from git**
 ::
 
     git clone https://github.com/pothosware/pothos.git
@@ -91,7 +92,8 @@ Get the source code
     #for in-tree build of poco dependency library
     git submodule init && git submodule update
 
-    -- UPDATING FROM EXISTING CHECKOUT --
+**Update from an existing checkout**
+::
 
     cd pothos
     git pull origin master
