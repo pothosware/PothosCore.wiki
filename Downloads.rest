@@ -26,13 +26,13 @@ The PPAs support the following Ubuntu releases:
 **Add the following PPAs to your Ubuntu system based on your needs:**
 ::
 
-    #core framework and toolkits
+    #core framework and toolkits (required)
     sudo add-apt-repository -y ppa:pothosware/framework
 
-    #support libraries for pothos
+    #support libraries for pothos (required)
     sudo add-apt-repository -y ppa:pothosware/support
 
-    #supplies soapysdr and other drivers
+    #supplies soapysdr and drivers (required for SDR support)
     sudo add-apt-repository -y ppa:myriadrf/drivers
 
     #needed when using bladerf devices
