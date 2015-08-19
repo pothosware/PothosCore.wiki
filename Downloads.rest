@@ -45,7 +45,7 @@ The PPAs support the following Ubuntu releases:
 **Install Pothos with GUI tools and all official toolkits:**
 ::
 
-    sudo apt-get install pothos-all pothos-util
+    sudo apt-get install pothos-all
 
 **Using SDR hardware?**
 Install Soapy SDR and support drivers for your hardware:
