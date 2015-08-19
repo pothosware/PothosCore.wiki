@@ -17,7 +17,6 @@ The PPAs support the following Ubuntu releases:
 
 * Precise (12.04 LTS) (SDR drivers only)
 * Trusty (14.04 LTS)
-* Utopic (14.10)
 * Vivid (15.04)
 * Wily (15.10)
 
