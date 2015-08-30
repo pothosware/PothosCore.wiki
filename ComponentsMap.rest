@@ -9,15 +9,15 @@
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `Designer GUI`_                                | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png        |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `Graphical widgets`_                           |                                                                                                |
+| `Graphical widgets`_                           | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png        |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `Graphical plotters`_                          |                                                                                                |
+| `Graphical plotters`_                          | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png        |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | **Processing blocks**                                                                                                                           |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `General blocks`_                              |                                                                                                |
+| `General blocks`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png    |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `Comms/DSP blocks`_                            |                                                                                                |
+| `Comms/DSP blocks`_                            | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/pothos_small.png    |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `OpenCL support`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/opencl_small.png    |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
