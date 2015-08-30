@@ -39,11 +39,11 @@
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | **Support libraries**                                                                                                                           |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `Qwt plotter library`_                         |                                                                                                |
+| `Qwt plotter library`_                         | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png        |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `muparserX expression evaluator`_              |                                                                                                |
+| `muparserX evaluator`_                         | .. image:: http://articles.beltoforion.de/en/muparserx//images/ok.png                          |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `Poco development framework`_                  | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/poco_small.png      |
+| `Poco framework`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/poco_small.png      |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 
 .. _`Framework library`: https://github.com/pothosware/pothos-library/wiki
@@ -61,6 +61,6 @@
 .. _`Audio support`: https://github.com/pothosware/pothos-audio/wiki
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
 .. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
-.. _`muparserX expression evaluator`: http://articles.beltoforion.de/article.php?a=muparserx
-.. _`Poco development framework`: http://pocoproject.org/
+.. _`muparserX evaluator`: http://articles.beltoforion.de/article.php?a=muparserx
+.. _`Poco framework`: http://pocoproject.org/
 .. _`Qwt plotter library`: http://qwt.sourceforge.net/
