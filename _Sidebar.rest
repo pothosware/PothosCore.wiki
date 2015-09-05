@@ -41,6 +41,7 @@ Documentation
 
 * `Build guide`_
 * `GUI Tutorial`_
+* `SDR Tutorial`_
 * `Doxygen docs`_
 * `PothosUtil Guide`_
 * `Blocks coding guide`_
@@ -53,6 +54,7 @@ Documentation
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/doxygen/
 .. _`Build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
 .. _`GUI Tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
 .. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
 .. _`Extending serialization`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
 .. _`Remote control guide`: https://github.com/pothosware/pothos-library/wiki/RemoteControlGuide
