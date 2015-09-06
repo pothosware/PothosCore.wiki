@@ -27,17 +27,24 @@ Get the Pothos development environment up and running with the `getting started 
 Project status
 ================================================
 
-* `Release tag 0.2.0 available`_
+* Master branch approaching v0.3
+* `New GUI plotters toolkit`_
+* `New communications toolkit`_
+* `Simple modem example uploaded`_
+* `Release tag 0.2.1 available`_
 * `Ubuntu packages available`_
 * `Windows installer available`_
 * `January 2015 status update video`_
 * `There is now a Pothos users' group`_
 
+.. _`New GUI plotters toolkit`: https://github.com/pothosware/pothos-plotters/wiki
+.. _`New communications toolkit`: https://github.com/pothosware/pothos-comms/wiki
+.. _`Simple modem example uploaded`: https://github.com/pothosware/pothos-demos/wiki/Modem-Example0
 .. _`Windows installer available`: https://github.com/pothosware/pothos/wiki/Downloads
 .. _`Ubuntu packages available`: https://github.com/pothosware/pothos/wiki/Downloads
 .. _`January 2015 status update video`: http://www.joshknows.com/blog/63/PothosJanuary2015StatusUpdateVideo
 .. _`There is now a Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
-.. _`Release tag 0.2.0 available`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`Release tag 0.2.1 available`: https://github.com/pothosware/pothos/wiki/Releases
 
 ================================================
 Available toolkits
