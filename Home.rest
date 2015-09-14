@@ -138,6 +138,7 @@ Project resources
 ================================================
 
 * Dive into the graphical developer tools with the `Pothos GUI tutorial`_.
+* Using SDR blocks? Checkout the `Pothos SDR tutorial`_ for helpful tips.
 * Learn more about the scheduler and how it works in `Scheduler explained`_.
 * Explore the install and execute JSON topologies with the `PothosUtil Guide`_.
 * Follow the `Blocks Coding Guide`_ to create custom C++ processing blocks.
@@ -146,6 +147,7 @@ Project resources
 * `Extend serialization support`_ for custom data structures to traverse network boundaries.
 
 .. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
 .. _`Scheduler explained`: https://github.com/pothosware/pothos-library/wiki/SchedulerExplained
 .. _`PothosUtil Guide`: https://github.com/pothosware/pothos-library/wiki/PothosUtilGuide
 .. _`Documentation`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
