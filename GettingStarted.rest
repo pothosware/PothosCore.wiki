@@ -28,7 +28,7 @@ Visit the `binary downloads`_ to see if packages are available for your OS.
 Linux packages
 #######################
 
-Under **Linux**, the various software projects are split-up into many packages.
+Under Linux, the various software projects are split-up into many packages.
 Users may install some of the software from pre-built packages,
 and other software components from source -- based on development needs.
 Visit the `binary downloads`_ to see if packages are available for your distribution.
@@ -37,7 +37,7 @@ Visit the `binary downloads`_ to see if packages are available for your distribu
 Windows installer
 #######################
 
-For **Windows**, the `Pothos SDR environment`_ is an all-in-one installer
+For Windows, the `Pothos SDR environment`_ is an all-in-one installer
 for a complete SDR development environment.
 We highly recommend that windows users follow the `Pothos SDR getting started tutorial`_
 for additional configuration steps, and important first-time configuration settings.
