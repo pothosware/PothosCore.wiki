@@ -26,12 +26,18 @@ Prebuilt software
 Pre-built binaries/distribution packages are available for a few major operating systems.
 Visit the `binary downloads`_ to see if packages are available for your OS.
 
-The windows binary is an all-in-one installer for a complete SDR development environment.
-However, under linux, the various software projects are split-up into many packages.
+For **Windows**, the `Pothos SDR environment`_ is an all-in-one installer
+for a complete SDR development environment.
+We highly recommend that windows users follow the `Pothos SDR getting started tutorial`_
+for additional configuration steps, and important environment variable settings.
+
+Under **Linux**, the various software projects are split-up into many packages.
 Users may install some of the software from pre-built packages,
 and other software components from source -- based on development needs.
 
+.. _`Pothos SDR environment`: https://github.com/pothosware/PothosSDR/wiki
 .. _`binary downloads`: https://github.com/pothosware/pothos/wiki/Downloads
+.. _`Pothos SDR getting started tutorial`: https://github.com/pothosware/PothosSDR/wiki/Tutorial
 
 #######################
 Source install
