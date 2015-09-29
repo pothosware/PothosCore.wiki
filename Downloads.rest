@@ -53,8 +53,11 @@ Install Soapy SDR and support drivers for your hardware:
     #runtime files and python language bindings
     sudo apt-get install soapysdr python-soapysdr python-numpy
 
+    #osmo sdr support:
+    sudo apt-get install osmo-sdr soapyosmo-osmosdr
+
     #rtl sdr support:
-    sudo apt-get install soapyosmo-rtlsdr
+    sudo apt-get install rtl-sdr soapyosmo-rtlsdr
 
     #blade rf support:
     sudo apt-get install bladerf soapy-bladerf
