@@ -57,13 +57,13 @@ Install Soapy SDR and support drivers for your hardware:
     sudo apt-get install osmo-sdr soapyosmo-osmosdr
 
     #rtl sdr support:
-    sudo apt-get install rtl-sdr soapyosmo-rtlsdr
+    sudo apt-get install rtl-sdr soapysdr-rtlsdr
 
     #blade rf support:
     sudo apt-get install bladerf soapy-bladerf
 
     #hack rf support:
-    sudo apt-get install hackrf soapyosmo-hackrf
+    sudo apt-get install hackrf soapysdr-hackrf
 
     #usrp support:
     sudo apt-get install uhd uhd-soapysdr soapysdr-uhd
@@ -74,8 +74,12 @@ Install Soapy SDR and support drivers for your hardware:
     #miri SDR support:
     sudo apt-get install miri-sdr soapyosmo-mirisdr
 
-    #rf space supports:
+    #rf space support:
     sudo apt-get install soapyosmo-rfspace
+
+    #airspy support:
+    sudo apt-get install airspy soapyosmo-airspy
+
 
 **Developing with Pothos or Soapy SDR?**
 Install development packages:
