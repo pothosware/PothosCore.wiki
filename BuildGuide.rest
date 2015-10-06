@@ -72,8 +72,12 @@ OSX
 
 .. image:: http://i.imgur.com/gLxShgE.jpg
 
-* XCode for compiler tools
-* Macports for everything else
+* XCode command line tools (clang, gcc, g++)
+
+Homebrew install dependencies:
+::
+
+    brew install cmake poco qt5
 
 ----
 
