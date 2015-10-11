@@ -72,12 +72,8 @@ OSX
 
 .. image:: http://i.imgur.com/gLxShgE.jpg
 
-* XCode command line tools (clang, gcc, g++)
-
-Homebrew install dependencies:
-::
-
-    brew install cmake poco qt5
+Install Pothos, various toolkits, and dependencies
+with a few simple commands using the `Pothos Homebrew tap`_.
 
 ----
 
