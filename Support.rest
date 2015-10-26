@@ -5,7 +5,7 @@
 The Pothos users' group is for announcements, public discussions, and software support.
 The group is public, but you will have to join first to create and reply to posts.
 Any questions, bug reports, feedback, and other useful discussion is welcomed.
-Or simply subscribe for regular annoucements about features and releases.
+Or simply subscribe for regular announcements about features and releases.
 
 .. image:: http://caaleague.org/caa/wp-content/uploads/2011/12/join-our-mailing-list-contact-form.png
 
@@ -13,6 +13,18 @@ Or simply subscribe for regular annoucements about features and releases.
 * The group email address is pothos-users@googlegroups.com
 
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
+
+================================================
+Create an issue in the tracker
+================================================
+
+Found a bug? Have a feature request?
+The issue trackers are open to the public and should be used
+to report bugs, post patches, and create feature requests.
+Find the appropriate project (https://github.com/pothosware/)
+and create a new issue on the github issue tracker.
+For more complicated issues and length discussions,
+please consider the users' group instead.
 
 ================================================
 `Contact the maintainer`_
