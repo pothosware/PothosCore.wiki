@@ -23,7 +23,7 @@ The issue trackers are open to the public and should be used
 to report bugs, post patches, and create feature requests.
 Find the appropriate project (https://github.com/pothosware/)
 and create a new issue on the github issue tracker.
-For more complicated issues and length discussions,
+For more complicated issues and lengthy discussions,
 please consider the users' group instead.
 
 ================================================
