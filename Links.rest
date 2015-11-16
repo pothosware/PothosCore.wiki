@@ -22,6 +22,7 @@ DSP libraries
 * liquid-dsp - http://liquidsdr.org/
 * kissFFT - http://sourceforge.net/projects/kissfft/
 * DSPFilters - https://github.com/vinniefalco/DSPFilters
+* spuce - https://github.com/audiofilter/spuce
 
 ------------------------------------------------------------
 CPU Information
