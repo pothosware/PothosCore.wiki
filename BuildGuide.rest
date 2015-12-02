@@ -50,6 +50,9 @@ you may still want to install some of the build dependencies from our PPA:
     sudo apt-get update
     sudo apt-get install libsoapysdr-dev
 
+    #spuce filter design library (also from myriadrf)
+    sudo apt-get install libspuce-dev
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -91,7 +94,7 @@ Get the source code
     git clone https://github.com/pothosware/pothos.git
     cd pothos
 
-    #for in-tree build of poco dependency library
+    #for in-tree build of poco, spuce, qwt dependencies
     git submodule init && git submodule update
 
 **Update from an existing checkout**
