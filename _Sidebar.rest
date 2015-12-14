@@ -52,16 +52,16 @@ Documentation
 * `Remote control guide`_
 * `Extending serialization`_
 
-.. _`Scheduler explained`: https://github.com/pothosware/pothos-library/wiki/SchedulerExplained
-.. _`PothosUtil Guide`: https://github.com/pothosware/pothos-library/wiki/PothosUtilGuide
+.. _`Scheduler explained`: https://github.com/pothosware/pothos/wiki/SchedulerExplained
+.. _`PothosUtil Guide`: https://github.com/pothosware/pothos/wiki/PothosUtilGuide
 .. _`Doxygen docs`: http://pothosware.github.io/pothos/doxygen/
 .. _`Build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
 .. _`GUI Tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
 .. _`SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
 .. _`Filter Tutorial`: https://github.com/pothosware/pothos-comms/wiki/FilterTutorial
-.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
-.. _`Extending serialization`: https://github.com/pothosware/pothos-library/wiki/ExtendingSerialization
-.. _`Remote control guide`: https://github.com/pothosware/pothos-library/wiki/RemoteControlGuide
+.. _`Blocks coding guide`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide
+.. _`Extending serialization`: https://github.com/pothosware/pothos/wiki/ExtendingSerialization
+.. _`Remote control guide`: https://github.com/pothosware/pothos/wiki/RemoteControlGuide
 
 -----------------------------------------------------------------
 Toolkits

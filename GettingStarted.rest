@@ -93,7 +93,7 @@ from the framework APIs and within the Pothos GUI.
 The `Blocks coding guide`_ will guide you through creating a block and compilation scripts,
 and goes into intricate detail about using the Pothos Framework API.
 
-.. _`Blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+.. _`Blocks coding guide`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide
 
 #######################
 Python processing blocks

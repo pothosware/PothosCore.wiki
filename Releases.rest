@@ -24,7 +24,7 @@ Click on one of the changelogs below to see the changes for a given project.
 .. _`Pothos Comms Toolkit`: https://github.com/pothosware/pothos-comms/blob/master/Changelog.txt
 .. _`Pothos GUI Toolkit`: https://github.com/pothosware/pothos-gui/blob/master/Changelog.txt
 .. _`Pothos Java Toolkit`: https://github.com/pothosware/pothos-java/blob/master/Changelog.txt
-.. _`Pothos C++ Library`: https://github.com/pothosware/pothos-library/blob/master/Changelog.txt
+.. _`Pothos C++ Library`: https://github.com/pothosware/pothos/blob/master/Changelog.txt
 .. _`Pothos OpenCL Toolkit`: https://github.com/pothosware/pothos-opencl/blob/master/Changelog.txt
 .. _`Pothos Plotters Toolkit`: https://github.com/pothosware/pothos-plotters/blob/master/Changelog.txt
 .. _`Pothos Python Toolkit`: https://github.com/pothosware/pothos-python/blob/master/Changelog.txt

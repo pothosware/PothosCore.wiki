@@ -10,7 +10,7 @@ to minimize overhead and uncessary memory copies.
 
 Details:
 
-* https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#buffer-resource-api-dma
+* https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#buffer-resource-api-dma
 * https://github.com/pothosware/pothos-opencl/wiki
 
 ------------------------------------------------------------
@@ -34,7 +34,7 @@ The API design is the culmination of years of experience with prior projects.
 We hope that you find the API intuitive and easy to navigate.
 For more details, examples, and descriptions, take a look at the `blocks coding guide`_. 
 
-.. _`blocks coding guide`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide
+.. _`blocks coding guide`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide
 
 **Minimal boiler plate:** Coding up a new processing block and making it available to the system should be easy. We want to minimize the user's required effort and the amount of code that has to be duplicated.
 Pothos provides cmake modules to simplify building and installing custom blocks.
@@ -42,7 +42,7 @@ Making a new block is as simple as a single C++ file and a CMake command.
 
 For an example, take a look at the creating a block example:
 
-* https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#creating-a-block
+* https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#creating-a-block
 
 ------------------------------------------------------------
 Feature-complete GUI
@@ -89,11 +89,11 @@ that Pothos can offer to authors of processing IP:
 * `Signals and slots API`_
 * `Buffer access API`_
 
-.. _`Stream oriented API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#streaming-api
-.. _`Stream metadata API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#labels-api
-.. _`Discrete messaging API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#messaging-api
-.. _`Signals and slots API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#signals-and-slots-api
-.. _`Buffer access API`: https://github.com/pothosware/pothos-library/wiki/BlocksCodingGuide#buffer-access-api
+.. _`Stream oriented API`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#streaming-api
+.. _`Stream metadata API`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#labels-api
+.. _`Discrete messaging API`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#messaging-api
+.. _`Signals and slots API`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#signals-and-slots-api
+.. _`Buffer access API`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#buffer-access-api
 
 ------------------------------------------------------------
 Roadmap features

@@ -41,12 +41,14 @@
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `Qwt plotter library`_                         | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/qt_small.png        |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `muparserX evaluator`_                         | .. image:: http://articles.beltoforion.de/en/muparserx//images/ok.png                          |
+| `muparserX evaluator`_                         | .. image:: http://articles.beltoforion.de/en/muparserx/images/ok.png                           |
++------------------------------------------------+------------------------------------------------------------------------------------------------+
+| `Spuce filter designer`_                       |                                                                                                |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `Poco framework`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/poco_small.png      |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 
-.. _`Framework library`: https://github.com/pothosware/pothos-library/wiki
+.. _`Framework library`: https://github.com/pothosware/pothos/wiki
 .. _`Designer GUI`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
 .. _`Graphical plotters`: https://github.com/pothosware/pothos-plotters/wiki
@@ -64,3 +66,4 @@
 .. _`muparserX evaluator`: http://articles.beltoforion.de/article.php?a=muparserx
 .. _`Poco framework`: http://pocoproject.org/
 .. _`Qwt plotter library`: http://qwt.sourceforge.net/
+.. _`Spuce filter designer`: https://github.com/audiofilter/spuce/blob/master/README.md
