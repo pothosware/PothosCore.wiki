@@ -91,17 +91,19 @@ Get the source code
 **First time repository clone from git**
 ::
 
-    git clone https://github.com/pothosware/pothos.git
-    cd pothos
-
-    #for in-tree build of poco, spuce, qwt dependencies
-    git submodule init && git submodule update
+    #git clone with recursive submodule checkout
+    git clone --recursive https://github.com/pothosware/pothos.git
 
 **Update from an existing checkout**
 ::
 
     cd pothos
+
+    #update to latest master branch
     git pull origin master
+
+    #update submodules to latest tracking branch
+    git submodule update --init --recursive --remote
 
 ----
 
