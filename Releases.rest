@@ -16,7 +16,6 @@ Click on one of the changelogs below to see the changes for a given project.
 * `Pothos Plotters Toolkit`_
 * `Pothos Python Toolkit`_
 * `Pothos SDR Toolkit`_
-* `Pothos Util Toolkit`_
 * `Pothos Widgets Toolkit`_
 
 .. _`Pothos Audio Toolkit`: https://github.com/pothosware/pothos-audio/blob/master/Changelog.txt
@@ -29,7 +28,6 @@ Click on one of the changelogs below to see the changes for a given project.
 .. _`Pothos Plotters Toolkit`: https://github.com/pothosware/pothos-plotters/blob/master/Changelog.txt
 .. _`Pothos Python Toolkit`: https://github.com/pothosware/pothos-python/blob/master/Changelog.txt
 .. _`Pothos SDR Toolkit`: https://github.com/pothosware/pothos-sdr/blob/master/Changelog.txt
-.. _`Pothos Util Toolkit`: https://github.com/pothosware/pothos-util/blob/master/Changelog.txt
 .. _`Pothos Widgets Toolkit`: https://github.com/pothosware/pothos-widgets/blob/master/Changelog.txt
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
