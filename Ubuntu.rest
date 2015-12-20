@@ -2,10 +2,10 @@
 Ubuntu package support
 ================================================
 
-.. image:: http://i.imgur.com/m6ihRGz.png
-
 The `Pothosware Framework PPA`_ contains deb packages for the Pothos framework and various Pothos toolkits.
 Soapy SDR and a slew of hardware support drivers are provided by the `MyriadRF SDR Drivers PPA`_.
+
+.. image:: http://i.imgur.com/m6ihRGz.png
 
 The PPAs support the following Ubuntu releases:
 
