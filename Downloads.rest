@@ -5,7 +5,7 @@ Downloads and binary installers
 .. contents:: Binary Downloads Table of Contents
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Ubuntu package repository
+Ubuntu packages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://i.imgur.com/m6ihRGz.png
@@ -15,7 +15,7 @@ The Pothosware Framework PPA contains deb packages for the Pothos framework and 
 * https://github.com/pothosware/pothos/wiki/Ubuntu
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-openSUSE package repository
+openSUSE packages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://i.imgur.com/rre4Avj.png
@@ -25,7 +25,7 @@ This openSUSE repository contains packages for a variety of software in the SDR 
 * https://build.opensuse.org/project/show/home:mnhauke:sdr
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Windows Pothos SDR environment
+Windows installer
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://i.imgur.com/Ce24OeT.png
@@ -41,7 +41,7 @@ Or go direct to downloads:
 * http://downloads.myriadrf.org/builds/PothosSDR/
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-OSX support through homebrew
+OSX homebrew
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. image:: http://i.imgur.com/gLxShgE.jpg
