@@ -87,6 +87,21 @@ Install Soapy SDR and support drivers for your hardware:
     sudo apt-get install airspy soapyosmo-airspy
 
 
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Testing the installation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Open a terminal and run:
+::
+
+    #print information about the install
+    PothosUtil --system-info
+    SoapySDRUtil --info
+
+    #run the design GUI -- there should also be a menu shortcut
+    PothosGui
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Development environment
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
