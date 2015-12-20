@@ -28,18 +28,16 @@ Project status
 ================================================
 
 * Checkout the `pothos-users forum`_
-* Master branch `approaching v0.3`_
 * `New GUI plotters toolkit`_
 * `New communications toolkit`_
 * `Simple modem example uploaded`_
-* `Release tag 0.2.1 available`_
+* `Release tag 0.3.0 available`_
 
 .. _`pothos-users forum`: https://groups.google.com/forum/#!forum/pothos-users
-.. _`approaching v0.3`: https://github.com/pothosware/pothos/issues/29
 .. _`New GUI plotters toolkit`: https://github.com/pothosware/pothos-plotters/wiki
 .. _`New communications toolkit`: https://github.com/pothosware/pothos-comms/wiki
 .. _`Simple modem example uploaded`: https://github.com/pothosware/pothos-demos/wiki/Modem-Example0
-.. _`Release tag 0.2.1 available`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`Release tag 0.3.0 available`: https://github.com/pothosware/pothos/wiki/Releases
 
 ================================================
 Available toolkits
