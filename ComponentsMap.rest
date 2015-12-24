@@ -43,7 +43,7 @@
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `muparserX evaluator`_                         | .. image:: http://articles.beltoforion.de/en/muparserx/images/ok.png                           |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
-| `Spuce filter designer`_                       | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/audiofilter_icon.png|
+| `Spuce filter designer`_                       |.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/audiofilter_small.png|
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
 | `Poco framework`_                              | .. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/poco_small.png      |
 +------------------------------------------------+------------------------------------------------------------------------------------------------+
