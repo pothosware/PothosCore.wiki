@@ -70,8 +70,10 @@ Toolkits
 * `Components map`_
 * `General blocks`_
 * `Comms/DSP blocks`_
+* `Graphical designer`_
 * `Graphical widgets`_
 * `Graphical plotters`_
+* `Python bindings`_
 * `OpenCL support`_
 * `SDR devices`_
 * `Audio devices`_
@@ -82,8 +84,10 @@ Toolkits
 .. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
 .. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
 .. _`Comms/DSP blocks`: https://github.com/pothosware/pothos-comms/wiki
+.. _`Graphical designer`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
 .. _`Graphical plotters`: https://github.com/pothosware/pothos-plotters/wiki
+.. _`Python bindings`: https://github.com/pothosware/pothos-python/wiki
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
 .. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Audio devices`: https://github.com/pothosware/pothos-audio/wiki
