@@ -29,6 +29,10 @@ Ubuntu
 
 Recommended apt-get install instructions for Ubuntu:
 ::
+    
+    #Note: your system may have libqwt-dev installed
+    #libqwt-dev is a qt4 package and it may conflict
+    sudo apt-get remove libqwt-dev
 
     sudo apt-get install \
         libnuma-dev cmake g++ \
