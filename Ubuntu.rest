@@ -49,18 +49,29 @@ Install Pothos with GUI tools and all official toolkits:
 
     sudo apt-get install pothos-all
 
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SDR runtime Packages
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Install Soapy SDR runtime and utility packages:
+::
+
+    #soapy sdr runtime and utilities
+    sudo apt-get install soapysdr
+
+    #python language bindings
+    sudo apt-get install python-soapysdr python-numpy
+
+    #using soapy sdr for remote device support?
+    sudo apt-get install soapysdr-remote soapysdr-server
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 SDR hardware Packages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Install Soapy SDR and support drivers for your hardware:
+Install Soapy SDR support drivers for your hardware:
 ::
-
-    #runtime files and python language bindings
-    sudo apt-get install soapysdr python-soapysdr python-numpy
-
-    #using soapy sdr for remote device support?
-    sudo apt-get install soapysdr-remote soapysdr-server
 
     #osmo sdr support:
     sudo apt-get install osmo-sdr soapyosmo-osmosdr
