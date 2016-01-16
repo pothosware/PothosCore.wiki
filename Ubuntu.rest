@@ -37,6 +37,9 @@ Add the following PPAs to your Ubuntu system based on your needs:
     #needed when using bladerf devices
     sudo add-apt-repository -y ppa:bladerf/bladerf
 
+    #needed when using usrp devices
+    sudo add-apt-repository -y ppa:ettusresearch/uhd
+
     #always update after adding PPAs
     sudo apt-get update
 
