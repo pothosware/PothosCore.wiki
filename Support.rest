@@ -15,6 +15,14 @@ Or simply subscribe for regular announcements about features and releases.
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
 
 ================================================
+IRC chat on freenode.net
+================================================
+
+Visit the **#pothos** channel on `freenode.net`_ for help, discussions, announcements, and playful banter.
+
+.. _`freenode.net`: https://freenode.net/
+
+================================================
 Create an issue in the tracker
 ================================================
 
