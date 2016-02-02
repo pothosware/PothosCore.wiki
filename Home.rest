@@ -13,7 +13,7 @@ Read more on the `project overview page`_.
 
 .. _`project overview page`: https://github.com/pothosware/pothos/wiki/Overview
 
-.. image:: http://www.joshknows.com/images/cache/a88960627c977ee93b544b8e8f24c438.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-demos/images/test_freq_xlating_filter.png
 
 ================================================
 Getting started
