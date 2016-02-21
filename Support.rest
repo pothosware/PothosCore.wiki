@@ -18,9 +18,9 @@ Or simply subscribe for regular announcements about features and releases.
 IRC chat on freenode.net
 ================================================
 
-Visit the **#pothos** channel on `freenode.net`_ for help, discussions, announcements, and playful banter.
+Visit the `#pothos on freenode.net`_ for help, discussions, announcements, and playful banter.
 
-.. _`freenode.net`: https://freenode.net/
+.. _`#pothos on freenode.net`: https://kiwiirc.com/client/irc.freenode.net/#pothos
 
 ================================================
 Create an issue in the tracker
