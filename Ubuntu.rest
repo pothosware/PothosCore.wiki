@@ -127,7 +127,7 @@ Install development packages based on your needs:
 ::
 
     #developing custom processing blocks
-    sudo apt-get install libpoco-dev-min libpothos-dev
+    sudo apt-get install libpoco-dev libpothos-dev
 
     #developing SDR hardware or using soapy API
     sudo apt-get install libsoapysdr-dev
