@@ -38,7 +38,7 @@ Follow the tutorial steps:
 
 Or go direct to downloads:
 
-* http://downloads.myriadrf.org/builds/PothosSDR/
+* http://downloads.myriadrf.org/builds/PothosSDR/?C=M;O=D
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OSX homebrew
