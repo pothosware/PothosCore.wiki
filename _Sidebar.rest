@@ -93,6 +93,7 @@ Toolkits
 * `FPGA support`_
 * `Zynq support`_
 * `GNU Radio support`_
+* `BTLE demo blocks`_
 
 .. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
 .. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
@@ -107,3 +108,4 @@ Toolkits
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
 .. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
+.. _`BTLE demo blocks`: https://github.com/DesignSparkrs/sdr-ble-demo/blob/master/README.md
