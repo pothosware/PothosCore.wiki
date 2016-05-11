@@ -6,7 +6,7 @@ The Pothos software suite is split into many sub-projects.
 Although the sub-projects are versioned together in a top-level master project.
 Click on one of the changelogs below to see the changes for a given project.
 
-* `Pothos C++ Library`_
+* `Pothos Core Framework`_
 * `Pothos Audio Toolkit`_
 * `Pothos Blocks Toolkit`_
 * `Pothos Comms Toolkit`_
@@ -18,7 +18,7 @@ Click on one of the changelogs below to see the changes for a given project.
 * `Pothos SDR Toolkit`_
 * `Pothos Widgets Toolkit`_
 
-.. _`Pothos C++ Library`: https://github.com/pothosware/pothos/blob/master/Changelog.txt
+.. _`Pothos Core Framework`: https://github.com/pothosware/pothos/blob/master/Changelog.txt
 .. _`Pothos Audio Toolkit`: https://github.com/pothosware/pothos-audio/blob/master/Changelog.txt
 .. _`Pothos Blocks Toolkit`: https://github.com/pothosware/pothos-blocks/blob/master/Changelog.txt
 .. _`Pothos Comms Toolkit`: https://github.com/pothosware/pothos-comms/blob/master/Changelog.txt
