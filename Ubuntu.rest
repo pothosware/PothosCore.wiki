@@ -10,8 +10,8 @@ Soapy SDR and a slew of hardware support drivers are provided by the `MyriadRF S
 The PPAs support the following Ubuntu releases:
 
 * Trusty (14.04 LTS)
-* Vivid (15.04)
 * Wily (15.10)
+* Xenial (16.04)
 
 .. _`Pothosware Framework PPA`: https://launchpad.net/~pothosware/+archive/ubuntu/framework/+packages
 .. _`MyriadRF SDR Drivers PPA`: https://launchpad.net/~myriadrf/+archive/ubuntu/drivers/+packages
