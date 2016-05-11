@@ -123,11 +123,8 @@ Open a terminal and run:
 Development environment
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Install development packages based on your needs:
-::
+Users may wish to build a more recent version of Pothos from source,
+but still use the PPAs to install various dependencies.
+Find this information documented in `Ubuntu section of the build guide`_.
 
-    #developing custom processing blocks
-    sudo apt-get install libpoco-dev libpothos-dev
-
-    #developing SDR hardware or using soapy API
-    sudo apt-get install libsoapysdr-dev
+.. _`Ubuntu section of the build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide#ubuntu
