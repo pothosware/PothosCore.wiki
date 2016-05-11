@@ -31,7 +31,7 @@ Project status
 * Checkout the `examples & demos`_
 * `New GUI connection work`_
 * `BTLE control demo blog`_
-* `Release tag 0.3.2 available`_
+* `Release tag 0.3.3 available`_
 * Version 0.4 API in the works
 
 .. _`pothos-users forum`: https://groups.google.com/forum/#!forum/pothos-users
