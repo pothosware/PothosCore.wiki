@@ -181,7 +181,7 @@ Instantiating blocks
 
 Example instantiation of MyBlock:
 ::
-    #include<Pothos/Init.hpp>
+    #include <Pothos/Init.hpp>
     #include <Pothos/Framework.hpp>
     #include <Pothos/Proxy.hpp>
 
