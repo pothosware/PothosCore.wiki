@@ -181,11 +181,13 @@ Instantiating blocks
 
 Example instantiation of MyBlock:
 ::
+    #include<Pothos/Init.hpp>
     #include <Pothos/Framework.hpp>
     #include <Pothos/Proxy.hpp>
 
     int main(void)
     {
+        Pothos::ScopedInit init; //loads modules
         auto env = Pothos::ProxyEnvironment::make("managed")
         auto registry = env->findProxy("Pothos/BlockRegistry");
         auto myBlock = registry.callProxy("/path/to/my_block", args...);
@@ -249,12 +251,14 @@ Making calls
 
 Example:
 ::
+    #include <Pothos/Init.hpp>
     #include <Pothos/Framework.hpp>
     #include <Pothos/Proxy.hpp>
     #include <iostream>
 
     int main(void)
     {
+        Pothos::ScopedInit init; //loads modules
         auto env = Pothos::ProxyEnvironment::make("managed")
         auto registry = env->findProxy("Pothos/BlockRegistry");
         auto myBlock = registry.callProxy("/path/to/my_block", args...);
@@ -684,11 +688,13 @@ Create and execute
 Example instantiation of blocks, topology, connections, and execution of design:
 ::
 
+    #include <Pothos/Init.hpp>
     #include <Pothos/Framework.hpp>
     #include <Pothos/Proxy.hpp>
 
     int main(void)
     {
+        Pothos::ScopedInit init; //loads modules
         auto env = Pothos::ProxyEnvironment::make("managed")
         auto registry = env->findProxy("Pothos/BlockRegistry");
         auto myDataConsumer = registry.callProxy("/path/to/my_data_consumer", args...);
