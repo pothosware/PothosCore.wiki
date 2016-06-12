@@ -49,3 +49,12 @@ OSX homebrew
 Install Pothos, SoapySDR, and various toolkits, using the homebrew package manager.
 
 * https://github.com/pothosware/homebrew-pothos/wiki
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FreeBSD ports
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://jabirproject.org/wp-content/uploads/2013/05/Freebsd-logo.png
+
+* Qwt6 for Qt5: https://www.mail-archive.com/kde-freebsd@kde.org/msg21200.html
+* Pothos, SoapySDR, spuce, muparserx: https://github.com/sghctoma/freebsd-ports
