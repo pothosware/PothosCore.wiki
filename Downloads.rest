@@ -56,5 +56,7 @@ FreeBSD ports
 
 .. image:: http://jabirproject.org/wp-content/uploads/2013/05/Freebsd-logo.png
 
+Please note that the sghctoma are a work in progress.
+
 * Qwt6 for Qt5: https://www.mail-archive.com/kde-freebsd@kde.org/msg21200.html
 * Pothos, SoapySDR, spuce, muparserx: https://github.com/sghctoma/freebsd-ports
