@@ -31,12 +31,14 @@ Project status
 * Checkout the `examples & demos`_
 * `New GUI connection work`_
 * `BTLE control demo blog`_
+* `LoRa modem demo blog`_
 * `Release tag 0.3.3 available`_
 * Version 0.4 API in the works
 
 .. _`pothos-users forum`: https://groups.google.com/forum/#!forum/pothos-users
 .. _`examples & demos`: https://github.com/pothosware/pothos-demos/wiki
 .. _`New GUI connection work`: http://www.joshknows.com/blog/73/InlineEventPortsForPothosGui
+.. _`LoRa modem demo blog`: https://myriadrf.org/blog/lora-modem-limesdr/
 .. _`BTLE control demo blog`: http://www.rs-online.com/designspark/electronics/eng/blog/an-intel-powered-wireless-multi-tool-for-the-iot-part-2
 .. _`Release tag 0.3.3 available`: https://github.com/pothosware/pothos/wiki/Releases
 
