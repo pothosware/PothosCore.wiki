@@ -183,21 +183,16 @@ Example instantiation of MyBlock:
 ::
     #include <Pothos/Init.hpp>
     #include <Pothos/Framework.hpp>
-    #include <Pothos/Proxy.hpp>
 
     int main(void)
     {
         Pothos::ScopedInit init; //loads modules
-        auto env = Pothos::ProxyEnvironment::make("managed")
-        auto registry = env->findProxy("Pothos/BlockRegistry");
-        auto myBlock = registry.callProxy("/path/to/my_block", args...);
+        auto myBlock = Pothos::BlockRegistry::make("/path/to/my_block", args...);
 
         //myBlock is now an object that can be connected into a topology
     }
 
 **Notes:**
-Whats all this proxy and environment stuff?
-We can ignore this for now and just assume its boilerplate.
 The registry takes the path in the block registry as a string,
 and the rest of the arguments are passed into the registered factory function.
 The resulting object is an opaque object representing an instantiated MyBlock.
@@ -253,15 +248,12 @@ Example:
 ::
     #include <Pothos/Init.hpp>
     #include <Pothos/Framework.hpp>
-    #include <Pothos/Proxy.hpp>
     #include <iostream>
 
     int main(void)
     {
         Pothos::ScopedInit init; //loads modules
-        auto env = Pothos::ProxyEnvironment::make("managed")
-        auto registry = env->findProxy("Pothos/BlockRegistry");
-        auto myBlock = registry.callProxy("/path/to/my_block", args...);
+        auto myBlock = Pothos::BlockRegistry::make("/path/to/my_block", args...);
 
         std::cout << "foo " << myBlock->call<int>("getFoo") << std::endl;
         myBlock->callVoid("setBar", true");
@@ -690,15 +682,12 @@ Example instantiation of blocks, topology, connections, and execution of design:
 
     #include <Pothos/Init.hpp>
     #include <Pothos/Framework.hpp>
-    #include <Pothos/Proxy.hpp>
 
     int main(void)
     {
         Pothos::ScopedInit init; //loads modules
-        auto env = Pothos::ProxyEnvironment::make("managed")
-        auto registry = env->findProxy("Pothos/BlockRegistry");
-        auto myDataConsumer = registry.callProxy("/path/to/my_data_consumer", args...);
-        auto myDataProducer = registry.callProxy("/path/to/my_data_producer", args...);
+        auto myDataConsumer = Pothos::BlockRegistry::make("/path/to/my_data_consumer", args...);
+        auto myDataProducer = Pothos::BlockRegistry::make("/path/to/my_data_producer", args...);
 
         //instantiate a topology
         Pothos::Topology topology;
@@ -778,10 +767,8 @@ MyHierachy.cpp
     public:
         MyHierachy(args...)
         {
-            auto env = Pothos::ProxyEnvironment::make("managed")
-            auto registry = env->findProxy("Pothos/BlockRegistry");
-            myBlockA = registry.callProxy("/path/to/my_block_a", args...);
-            myBlockB = registry.callProxy("/path/to/my_block_b", args...);
+            myBlockA = Pothos::BlockRegistry::make("/path/to/my_block_a", args...);
+            myBlockB = Pothos::BlockRegistry::make("/path/to/my_block_b", args...);
 
             this->connect(this, "in0", myBlockA, "0");
             this->connect(myBlockA, "0", myBlockB, "0");
@@ -855,7 +842,7 @@ Creating a signal
         void work(void)
         {
             //call takes a signal name, and any number of arguments
-            this->callVoid("eventOccured", 1234, "example");
+            this->emitSignal("eventOccured", 1234, "example");
         }
     };
 
