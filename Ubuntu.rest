@@ -52,6 +52,11 @@ Install Pothos with GUI tools and all official toolkits:
 
     sudo apt-get install pothos-all
 
+    #install bindings for python27
+    sudo apt-get install python-pothos
+
+    #install development files for python blocks
+    sudo apt-get install pothos-python-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 SDR runtime Packages
