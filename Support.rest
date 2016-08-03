@@ -2,12 +2,12 @@
 `Pothos users' group`_
 ================================================
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/email.png
+
 The Pothos users' group is for announcements, public discussions, and software support.
 The group is public, but you will have to join first to create and reply to posts.
 Any questions, bug reports, feedback, and other useful discussion is welcomed.
 Or simply subscribe for regular announcements about features and releases.
-
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/email.png
 
 * Sign up for the `Pothos users' group`_ hosted by google groups.
 * The group email address is pothos-users@googlegroups.com
@@ -37,6 +37,8 @@ Follow us on twitter `@pothosware`_ to get announcements and updates about devel
 ================================================
 Create an issue in the tracker
 ================================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/github.png
 
 Found a bug? Have a feature request?
 The issue trackers are open to the public and should be used
