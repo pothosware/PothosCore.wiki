@@ -23,6 +23,14 @@ Visit the `#pothos on freenode.net`_ for help, discussions, announcements, and p
 .. _`#pothos on freenode.net`: https://kiwiirc.com/client/irc.freenode.net/#pothos
 
 ================================================
+Follow us on twitter
+================================================
+
+Follow us on twitter `@pothosware`_ to get announcements and updates about development. 
+
+.. _`@pothosware`: https://twitter.com/pothosware
+
+================================================
 Create an issue in the tracker
 ================================================
 
