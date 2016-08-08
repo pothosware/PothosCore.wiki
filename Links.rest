@@ -1,9 +1,6 @@
 ------------------------------------------------------------
 Core dependencies
 ------------------------------------------------------------
-* Theron - http://www.theron-library.com/
-
-  * http://www.theron-library.com/index.php?t=page&p=documentation
 * Poco - http://pocoproject.org/index.html
 
   * http://pocoproject.org/documentation/
