@@ -5,41 +5,20 @@ The following is a guide to contributors to encourage a semblance of order.
 ------------------------------------------------------------------------
 Project structure
 ------------------------------------------------------------------------
-The top level pothos repository contains a copy of everything.
-Use the top level repository for normal development workflow.
+The top level pothos repository contains the framework library
+and submodules for the core tookits (blocks, gui, widgets...)
+Use the top level repository for framework development
+and clone the appropriate submodule for toolkit development.
 
-* https://github.com/pothosware/pothos
-
-^^^^^^^^^^^^^^^^^^^^^^^^^
-git subtree
-^^^^^^^^^^^^^^^^^^^^^^^^^
-All directories in the top level repo are actually sourced from separate individual repositories of the same name.
-The git subtree command is used to push and pull commits to and from the component repositories.
-Commits to the various subdirectories will be periodically pushed to the respective component repository.
-
-For example, to upload commits to pothos-gui, from the top level repository run:
-::
-
-    git subtree push --prefix=pothos-gui git@github.com:pothosware/pothos-gui.git master
-
-Read more about git subtree here:
-
-* http://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/
-
-Most component repositories are separable projects that can be built against the main library.
-They are maintained separately because its in the roadmap to do away with this top level repository!
+* Core framework: https://github.com/pothosware/pothos
+* Various toolkits: https://github.com/pothosware/ (pothos-*)
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Issue tracking
 ^^^^^^^^^^^^^^^^^^^^^^^^^
-There is no issue tracker for the top level.
-Issues for a component can be found in that component's issue tracker.
-Use the correct repository to create and comment on issues.
-
-Commits that address a specific issue should mention the issue number in the commit message.
-Use the #number format to cross reference the issue.
-That way, after the subtree push is done for the component in question,
-that commit will be referenced by the issue.
+The top level issue tracker is used for framework library or "high level" issues.
+Issues for an individual component can be found in that component's issue tracker.
+Please use the correct repository to create and comment on issues.
 
 ------------------------------------------------------------------------
 Licensing and copyright
@@ -59,7 +38,9 @@ Copyright
 Pothos follows the same copyright model as the Boost project.
 If you wrote a significant amount of code, anything more than a simple patch or bugfix,
 append your name, or the name of your organization to the top of the files in question.
-You wrote that code, you own it, and you agree to license it under the BSL 1.0.
+Proper code attribution signifies the copyright holder's intention to publish
+the contributions under the specified licensing,
+usually indicated by the "SPDX-License-Identifier".
 
 ------------------------------------------------------------------------
 Adding new dependencies
