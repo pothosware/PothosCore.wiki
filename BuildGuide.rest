@@ -36,7 +36,7 @@ Recommended apt-get install instructions for Ubuntu:
 
     sudo apt-get install \
         libnuma-dev cmake g++ \
-        libpython-dev python-numpy openjdk-7-jdk \
+        libpython-dev python-numpy \
         qtbase5-dev libqt5svg5-dev \
         portaudio19-dev libjack-jackd2-dev \
         graphviz
