@@ -52,8 +52,11 @@ Install Pothos with GUI tools and all official toolkits:
 
     sudo apt-get install pothos-all
 
-    #install bindings for python27
+    #install bindings for python2
     sudo apt-get install python-pothos
+
+    #or install bindings for python3
+    sudo apt-get install python3-pothos
 
     #install development files for python blocks
     sudo apt-get install pothos-python-dev
@@ -70,6 +73,9 @@ Install Soapy SDR runtime and utility packages:
 
     #python language bindings
     sudo apt-get install python-soapysdr python-numpy
+
+    #python3 language bindings
+    sudo apt-get install python3-soapysdr python3-numpy
 
     #using soapy sdr for remote device support?
     sudo apt-get install soapysdr-remote soapysdr-server
