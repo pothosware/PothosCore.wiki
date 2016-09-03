@@ -111,7 +111,7 @@ Install Soapy SDR support drivers for your hardware:
     sudo apt-get install soapy-module-rfspace
 
     #airspy support:
-    sudo apt-get install airspy soapy-module-airspy
+    sudo apt-get install airspy soapysdr-module-airspy
 
 
 
