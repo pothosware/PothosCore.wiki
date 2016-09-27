@@ -63,7 +63,7 @@ Windows
 .. image:: http://i.imgur.com/YAu30uL.png
 
 * CMake - http://www.cmake.org/cmake/resources/software.html
-* Visual studio 2012 or later
+* Visual studio 2013 or later
 
 *Optional dependencies based on your needs:*
 
