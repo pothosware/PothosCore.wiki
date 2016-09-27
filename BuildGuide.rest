@@ -13,7 +13,6 @@ If those dependencies are not available, the component does not build.
 * python development files for python bindings
 
   * and numpy as a runtime requirement
-* jdk for java bindings
 * qt5 development files for pothos-gui
 * portaudio for audio support
 * graphviz for topology debug view
