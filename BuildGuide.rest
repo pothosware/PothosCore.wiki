@@ -46,7 +46,6 @@ you may still want to install some of the build dependencies from our PPA:
     sudo apt-get update
     sudo apt-get install \
         libpoco-dev \
-        libqwt-qt5-dev \
         libmuparserx-dev \
         libpothos-serialization-dev
 
