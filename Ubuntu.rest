@@ -87,13 +87,13 @@ Install Soapy SDR support drivers for your hardware:
 ::
 
     #osmo sdr support:
-    sudo apt-get install osmo-sdr soapy-module-osmosdr
+    sudo apt-get install osmo-sdr soapysdr-module-osmosdr
 
     #rtl sdr support:
     sudo apt-get install rtl-sdr soapysdr-module-rtlsdr
 
     #blade rf support:
-    sudo apt-get install bladerf soapy-module-bladerf
+    sudo apt-get install bladerf soapysdr-module-bladerf
 
     #hack rf support:
     sudo apt-get install hackrf soapysdr-module-hackrf
@@ -105,10 +105,10 @@ Install Soapy SDR support drivers for your hardware:
     sudo apt-get install umtrx uhd uhd-soapysdr soapysdr-module-uhd
 
     #miri SDR support:
-    sudo apt-get install miri-sdr soapy-module-mirisdr
+    sudo apt-get install miri-sdr soapysdr-module-mirisdr
 
     #rf space support:
-    sudo apt-get install soapy-module-rfspace
+    sudo apt-get install soapysdr-module-rfspace
 
     #airspy support:
     sudo apt-get install airspy soapysdr-module-airspy
