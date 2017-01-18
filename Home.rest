@@ -74,7 +74,7 @@ Available toolkits
 .. _`Audio devices`: https://github.com/pothosware/pothos-audio/wiki
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
 .. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
-.. _`GNU Radio support`: https://github.com/pothosware/gnuradio/wiki
+.. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`BTLE demo blocks`: https://github.com/DesignSparkrs/sdr-ble-demo/blob/master/README.md
 
 ================================================

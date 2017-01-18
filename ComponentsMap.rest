@@ -58,7 +58,7 @@
 .. _`Java bindings`: https://github.com/pothosware/pothos-java/wiki
 .. _`Serialization`: https://github.com/pothosware/pothos-serialization/blob/master/README.md
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
-.. _`GNURadio support`: https://github.com/pothosware/gnuradio/wiki
+.. _`GNURadio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`SDR support`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Audio support`: https://github.com/pothosware/pothos-audio/wiki
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki

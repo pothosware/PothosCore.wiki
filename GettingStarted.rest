@@ -67,7 +67,7 @@ Source install
 
 .. _`build guide for Soapy SDR`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
 .. _`build guide for Pothos`: https://github.com/pothosware/pothos/wiki/BuildGuide
-.. _`GNU Radio build instructions`: https://github.com/pothosware/gnuradio/wiki#installation
+.. _`GNU Radio build instructions`: https://github.com/pothosware/gr-pothos/wiki#installation
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tutorials
