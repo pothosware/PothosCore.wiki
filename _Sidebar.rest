@@ -101,6 +101,7 @@ Toolkits
 * `Python bindings`_
 * `OpenCL support`_
 * `SDR devices`_
+* `IIO devices`_
 * `Audio devices`_
 * `FPGA support`_
 * `Zynq support`_
@@ -117,6 +118,7 @@ Toolkits
 .. _`Python bindings`: https://github.com/pothosware/pothos-python/wiki
 .. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
 .. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`IIO devices`: https://github.com/pothosware/pothos-iio/wiki
 .. _`Audio devices`: https://github.com/pothosware/pothos-audio/wiki
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
 .. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
