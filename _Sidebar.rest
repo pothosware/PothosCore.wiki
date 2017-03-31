@@ -95,6 +95,7 @@ Toolkits
 * `Components map`_
 * `General blocks`_
 * `Comms/DSP blocks`_
+* `Liquid DSP blocks`_
 * `Graphical designer`_
 * `Graphical widgets`_
 * `Graphical plotters`_
@@ -112,6 +113,7 @@ Toolkits
 .. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
 .. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
 .. _`Comms/DSP blocks`: https://github.com/pothosware/pothos-comms/wiki
+.. _`Liquid DSP blocks`: https://github.com/pothosware/PothosLiquidDSP/wiki
 .. _`Graphical designer`: https://github.com/pothosware/pothos-gui/wiki
 .. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
 .. _`Graphical plotters`: https://github.com/pothosware/pothos-plotters/wiki
