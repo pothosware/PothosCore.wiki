@@ -29,19 +29,23 @@ Project status
 
 * Checkout the `pothos-users forum`_
 * Checkout the `examples & demos`_
-* `July 2016 update blog`_
+* `Added PothosLiquidDSP`_
+* `Added Pothos-IIO`_
+* `New archive support`_
 * `New GUI connection work`_
 * `BTLE control demo blog`_
 * `LoRa modem demo blog`_
-* `Release tag 0.4.0 available`_
+* `Release tag 0.4.2 available`_
 
 .. _`pothos-users forum`: https://groups.google.com/forum/#!forum/pothos-users
 .. _`examples & demos`: https://github.com/pothosware/pothos-demos/wiki
-.. _`July 2016 update blog`: http://www.joshknows.com/blog/76/GuiAndFeaturesUpdateJuly2016
+.. _`Added PothosLiquidDSP`: https://github.com/pothosware/PothosLiquidDSP/wiki
+.. _`Added Pothos-IIO`: https://github.com/pothosware/pothos-iio/wiki
+.. _`New archive support`: http://www.joshknows.com/blog/77/NewArchiveSupportInPothos
 .. _`New GUI connection work`: http://www.joshknows.com/blog/73/InlineEventPortsForPothosGui
 .. _`LoRa modem demo blog`: https://myriadrf.org/blog/lora-modem-limesdr/
 .. _`BTLE control demo blog`: http://www.rs-online.com/designspark/electronics/eng/blog/an-intel-powered-wireless-multi-tool-for-the-iot-part-2
-.. _`Release tag 0.4.0 available`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`Release tag 0.4.2 available`: https://github.com/pothosware/pothos/wiki/Releases
 
 ================================================
 Available toolkits
