@@ -77,7 +77,7 @@ Install Soapy SDR runtime and utility packages:
     sudo apt-get install python3-soapysdr python3-numpy
 
     #using soapy sdr for remote device support?
-    sudo apt-get install soapysdr-remote soapysdr-server
+    sudo apt-get install soapysdr-module-remote soapysdr-server
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 SDR hardware Packages
