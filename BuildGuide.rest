@@ -46,8 +46,7 @@ you may still want to install some of the build dependencies from our PPA:
     sudo apt-get install \
         libpoco-dev \
         libspuce-dev \
-        libmuparserx-dev \
-        libpothos-serialization-dev
+        libmuparserx-dev
 
     #pre-packaged Soapy SDR development files
     sudo add-apt-repository -y ppa:myriadrf/drivers
