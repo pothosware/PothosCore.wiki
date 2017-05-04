@@ -22,7 +22,7 @@ openSUSE packages
 
 This openSUSE repository contains packages for a variety of software in the SDR ecosystem including Pothos and SoapySDR. Special thanks to Martin Hauke for maintaining this repository:
 
-* https://build.opensuse.org/project/show/home:mnhauke:sdr
+* https://build.opensuse.org/project/show/hardware:sdr
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows installer
