@@ -57,7 +57,7 @@ When not specified, the entry widget for a given property will appear as a line 
 ComboBox
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: http://geocap.atlassian.net/wiki/download/attachments/1933336/qcombobox.png?version=1&modificationDate=1302249831444&api=v2
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_combobox.png
 
 ::
 
@@ -76,7 +76,7 @@ When editable is true, the ComboBox can be edited by the user to provide additio
 SpinBox
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: http://geocap.atlassian.net/wiki/download/attachments/1933336/qspinbox.png?version=1&modificationDate=1302250171437&api=v2
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_spinbox.png
 
 ::
 
@@ -90,7 +90,7 @@ When not specified, the minimum and maximum use the full signed integer range.
 DoubleSpinBox
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: http://geocap.atlassian.net/wiki/download/attachments/1933336/qdoublespinbox.png?version=1&modificationDate=1302249831444&api=v2
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_doublespinbox.png
 
 ::
 
@@ -105,7 +105,7 @@ and decimals controls the displayable precision of the floating-point number.
 StringEntry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: http://geocap.atlassian.net/wiki/download/attachments/1933336/qlineedit.png?version=1&modificationDate=1302249831444&api=v2
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_stringentry.png
 
 ::
 
@@ -116,6 +116,8 @@ The StringEntry widget allows the user to edit a string-type parameter without e
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 FileEntry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_fileentry.png
 
 ::
 
@@ -129,7 +131,7 @@ Required parameters: mode=save or mode=open to control the type of file dialog.
 LineEdit
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: http://geocap.atlassian.net/wiki/download/attachments/1933336/qlineedit.png?version=1&modificationDate=1302249831444&api=v2
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_lineedit.png
 
 ::
 
@@ -141,6 +143,8 @@ This is the default widget when the user does not specify the *widget* field or 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 DTypeChooser
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_dtypechooser.png
 
 ::
 
@@ -157,6 +161,21 @@ Simply specify keyName=1 to enable the types associated with the key.
 * cint - complex signed fixed width integer types (8, 16, 32, 64 bits)
 * uint - all unsigned fixed width integer types (8, 16, 32, 64 bits)
 * cuint - complex unsigned fixed width integer types (8, 16, 32, 64 bits)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ToggleSwitch
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_toggleswitch.png
+
+::
+
+     * |widget ToggleSwitch(on=On Text, off=Off Text)
+
+The ToggleSwitch widget creates a slider-like widget for representing a boolean.
+Use the on and off keywords to set the appropriate label for the switch in its on and off positions.
+This is the default widget when the user does not specify the *widget* field
+and only two boolean (true/false) options are specified.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Parameter preview
