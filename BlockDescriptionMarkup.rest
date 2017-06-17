@@ -148,7 +148,7 @@ DTypeChooser
 
 ::
 
-    * |widget DTypeChooser(float=1,cfloat=1,int=1,cint=1)
+     * |widget DTypeChooser(float=1,cfloat=1,int=1,cint=1)
 
 The DTypeChooser widget creates a ComboBox to selected from standard data types.
 The optional keys provided to DTypeChooser control what options are made available.
@@ -176,6 +176,32 @@ The ToggleSwitch widget creates a slider-like widget for representing a boolean.
 Use the on and off keywords to set the appropriate label for the switch in its on and off positions.
 This is the default widget when the user does not specify the *widget* field
 and only two boolean (true/false) options are specified.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ToggleButton
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_togglebutton.png
+
+::
+
+     * |widget ToggleButton(on=On Text, off=Off Text)
+
+The ToggleButton widget creates a button with two modes (depressed and sticking out) for representing a boolean.
+Use the on and off keywords to set the appropriate label for the button in its depressed and off positions.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CheckBox
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_checkbox.png
+
+::
+
+     * |widget CheckBox(on=On Text, off=Off Text)
+
+The CheckBox widget creates a check-box widget and a label for representing a boolean.
+Use the on and off keywords to set the appropriate label for the box in its checked and off positions.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Parameter preview
