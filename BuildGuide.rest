@@ -46,6 +46,7 @@ you may still want to install some of the build dependencies from our PPA:
     sudo apt-get install \
         libpoco-dev \
         libspuce-dev \
+        nlohmann-json-dev \
         libmuparserx-dev
 
     #pre-packaged Soapy SDR development files
