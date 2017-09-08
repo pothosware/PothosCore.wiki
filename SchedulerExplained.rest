@@ -19,7 +19,7 @@ Terminology
 Actor model
 ---------------------------------------------------------------------
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/schedex_actors.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/schedex_actors.png
 
 The `Actor model`_ is the conceptual basis for concurrent computation in the Pothos scheduler.
 Every processing block fundamentally behaves as an actor in the system.
@@ -49,7 +49,7 @@ result in the all of the complexity of interactions occuring within the topology
 Thread pools
 ---------------------------------------------------------------------
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/schedex_threadpool.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/schedex_threadpool.png
 
 Thread pools are groups of threads that execute useful work among a set of blocks.
 Thread pools are highly configurable and different thread pools can be associated with different sets of blocks. This allows users to carefully configure and partition processing resources.
@@ -58,7 +58,7 @@ Thread pools are highly configurable and different thread pools can be associate
 Thread per block default
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/schedex_threadperactor.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/schedex_threadperactor.png
 
 By default, every block is created with a thread pool of one thread.
 This model is known as "thread-per-block" and is generally regarded as a safe default with very little side-effects.
@@ -69,7 +69,7 @@ It is up to the operating system to effectively schedule the execution of thread
 Many threads many blocks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/schedex_threadsMN.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/schedex_threadsMN.png
 
 Processors have a finite number of cores, and having more threads than cores does not necessarily equate with additional performance.
 In-fact, it can hurt performance. Rather than going to sleep and waiting for new resources to become available, a thread can continue to process another block that has available resources.
@@ -84,7 +84,7 @@ then are missing an opportunity for one of those cores to be performing work whi
 Advanced thread options
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/schedex_threadoptions.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/schedex_threadoptions.png
 
 Thread pools are not just configurable in terms of the number of threads:
 Each thread pool has additional configuration options such as priority, affinity, and scheduling mechanics.
@@ -141,7 +141,7 @@ These resources automatically replenish when upstream consumers release all refe
 Buffer management
 ---------------------------------------------------------------------
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/schedex_buffermanager.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/schedex_buffermanager.png
 
 Flexible buffer management is one of the highlights of Pothos.
 The goal of buffer management is to make the best use of memory possible,
@@ -176,7 +176,7 @@ This buffer manager can be installed into the output port of the DMA source bloc
 Examples of projects with custom buffer managers for DMA drivers:
 
 * https://github.com/pothosware/pothos-zynq/wiki
-* https://github.com/pothosware/pothos-opencl/wiki
+* https://github.com/pothosware/PothosOpenCL/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Buffer accumulator

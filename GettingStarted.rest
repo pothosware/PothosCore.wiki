@@ -7,7 +7,7 @@ Because software defined radio is a major use case for Pothos,
 this guide will help users to install SDR support toolkits as well.
 Learn more about Pothos and its capabilities on the `overview wiki page`_.
 
-.. _`overview wiki page`: https://github.com/pothosware/pothos/wiki/Overview
+.. _`overview wiki page`: https://github.com/pothosware/PothosCore/wiki/Overview
 
 .. contents:: Getting started table of contents
 
@@ -22,7 +22,7 @@ or you would like to install the bleeding edge.
 Pre-built binaries/distribution packages are available for a few major operating systems.
 Visit the `binary downloads`_ to see if packages are available for your OS.
 
-.. _`binary downloads`: https://github.com/pothosware/pothos/wiki/Downloads
+.. _`binary downloads`: https://github.com/pothosware/PothosCore/wiki/Downloads
 
 #######################
 Linux packages
@@ -66,7 +66,7 @@ Source install
   Follow these `GNU Radio build instructions`_ to install GNU Radio and Pothos bindings.
 
 .. _`build guide for Soapy SDR`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
-.. _`build guide for Pothos`: https://github.com/pothosware/pothos/wiki/BuildGuide
+.. _`build guide for Pothos`: https://github.com/pothosware/PothosCore/wiki/BuildGuide
 .. _`GNU Radio build instructions`: https://github.com/pothosware/gr-pothos/wiki#installation
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -82,7 +82,7 @@ Designs can be debugged live with graphical control and plotter widgets.
 Checkout the `Pothos GUI tutorial`_ to learn about instantiating and connecting blocks,
 inserting graphical widgets, and much more.
 
-.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
 
 #######################
 C++ processing blocks
@@ -93,7 +93,7 @@ from the framework APIs and within the Pothos GUI.
 The `Blocks coding guide`_ will guide you through creating a block and compilation scripts,
 and goes into intricate detail about using the Pothos Framework API.
 
-.. _`Blocks coding guide`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide
+.. _`Blocks coding guide`: https://github.com/pothosware/PothosCore/wiki/BlocksCodingGuide
 
 #######################
 Python processing blocks
@@ -102,7 +102,7 @@ Python processing blocks
 In addition, users can create and use blocks written in the Python programming language.
 Read more about creating Python processing blocks on the `Python toolkit wiki`_.
 
-.. _`Python toolkit wiki`: https://github.com/pothosware/pothos-python/wiki
+.. _`Python toolkit wiki`: https://github.com/pothosware/PothosPython/wiki
 
 #######################
 Hardware support modules

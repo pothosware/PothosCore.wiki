@@ -137,4 +137,4 @@ Users may wish to build a more recent version of Pothos from source,
 but still use the PPAs to install various dependencies.
 Find this information documented in `Ubuntu section of the build guide`_.
 
-.. _`Ubuntu section of the build guide`: https://github.com/pothosware/pothos/wiki/BuildGuide#ubuntu
+.. _`Ubuntu section of the build guide`: https://github.com/pothosware/PothosCore/wiki/BuildGuide#ubuntu

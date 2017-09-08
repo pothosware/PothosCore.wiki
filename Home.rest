@@ -11,9 +11,9 @@ Processing blocks can support computational offload and integration with DMA dev
 The project also has a diverse set of processing and hardware support toolkits.
 Read more on the `project overview page`_.
 
-.. _`project overview page`: https://github.com/pothosware/pothos/wiki/Overview
+.. _`project overview page`: https://github.com/pothosware/PothosCore/wiki/Overview
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-demos/images/test_freq_xlating_filter.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosDemos/images/test_freq_xlating_filter.png
 
 ================================================
 Getting started
@@ -21,7 +21,7 @@ Getting started
 
 Get the Pothos development environment up and running with the `getting started guide`_.
 
-.. _`getting started guide`: https://github.com/pothosware/pothos/wiki/GettingStarted
+.. _`getting started guide`: https://github.com/pothosware/PothosCore/wiki/GettingStarted
 
 ================================================
 Project status
@@ -38,14 +38,14 @@ Project status
 * `LoRa modem demo blog`_
 
 .. _`pothos-users forum`: https://groups.google.com/forum/#!forum/pothos-users
-.. _`examples & demos`: https://github.com/pothosware/pothos-demos/wiki
+.. _`examples & demos`: https://github.com/pothosware/PothosDemos/wiki
 .. _`Added PothosLiquidDSP`: https://github.com/pothosware/PothosLiquidDSP/wiki
-.. _`Added Pothos-IIO`: https://github.com/pothosware/pothos-iio/wiki
+.. _`Added Pothos-IIO`: https://github.com/pothosware/PothosIIO/wiki
 .. _`New archive support`: http://www.joshknows.com/blog/77/NewArchiveSupportInPothos
 .. _`New GUI connection work`: http://www.joshknows.com/blog/73/InlineEventPortsForPothosGui
 .. _`LoRa modem demo blog`: https://myriadrf.org/blog/lora-modem-limesdr/
 .. _`BTLE control demo blog`: http://www.rs-online.com/designspark/electronics/eng/blog/an-intel-powered-wireless-multi-tool-for-the-iot-part-2
-.. _`Release tag 0.5 available`: https://github.com/pothosware/pothos/wiki/Releases
+.. _`Release tag 0.5 available`: https://github.com/pothosware/PothosCore/wiki/Releases
 
 ================================================
 Available toolkits
@@ -66,16 +66,16 @@ Available toolkits
 * `GNU Radio support`_
 * `BTLE demo blocks`_
 
-.. _`Components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
-.. _`General blocks`: https://github.com/pothosware/pothos-blocks/wiki
-.. _`Comms/DSP blocks`: https://github.com/pothosware/pothos-comms/wiki
-.. _`Graphical designer`: https://github.com/pothosware/pothos-gui/wiki
-.. _`Graphical widgets`: https://github.com/pothosware/pothos-widgets/wiki
-.. _`Graphical plotters`: https://github.com/pothosware/pothos-plotters/wiki
-.. _`Python bindings`: https://github.com/pothosware/pothos-python/wiki
-.. _`OpenCL support`: https://github.com/pothosware/pothos-opencl/wiki
-.. _`SDR devices`: https://github.com/pothosware/pothos-sdr/wiki
-.. _`Audio devices`: https://github.com/pothosware/pothos-audio/wiki
+.. _`Components map`: https://github.com/pothosware/PothosCore/wiki/ComponentsMap
+.. _`General blocks`: https://github.com/pothosware/PothosBlocks/wiki
+.. _`Comms/DSP blocks`: https://github.com/pothosware/PothosComms/wiki
+.. _`Graphical designer`: https://github.com/pothosware/PothosFlow/wiki
+.. _`Graphical widgets`: https://github.com/pothosware/PothosWidgets/wiki
+.. _`Graphical plotters`: https://github.com/pothosware/PothosPlotters/wiki
+.. _`Python bindings`: https://github.com/pothosware/PothosPython/wiki
+.. _`OpenCL support`: https://github.com/pothosware/PothosOpenCL/wiki
+.. _`SDR devices`: https://github.com/pothosware/PothosSoapy/wiki
+.. _`Audio devices`: https://github.com/pothosware/PothosAudio/wiki
 .. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
 .. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
@@ -100,8 +100,8 @@ Additional information:
 * See the `Features summary`_ page for more detailed information.
 * See the `Roadmap features`_ page for future planned features.
 
-.. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
-.. _`Roadmap features`: https://github.com/pothosware/pothos/wiki/Roadmap
+.. _`Features summary`: https://github.com/pothosware/PothosCore/wiki/Features
+.. _`Roadmap features`: https://github.com/pothosware/PothosCore/wiki/Roadmap
 
 ================================================
 `Build and install`_
@@ -113,10 +113,10 @@ We have limited pre-built binaries available on the `Releases page`_.
 If you would like get involved with providing distribution binaries,
 please `contact us`_.
 
-.. _`Build and install`: https://github.com/pothosware/pothos/wiki/BuildGuide
-.. _`Build Guide`: https://github.com/pothosware/pothos/wiki/BuildGuide
-.. _`Releases page`: https://github.com/pothosware/pothos/wiki/Releases
-.. _`contact us`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Build and install`: https://github.com/pothosware/PothosCore/wiki/BuildGuide
+.. _`Build Guide`: https://github.com/pothosware/PothosCore/wiki/BuildGuide
+.. _`Releases page`: https://github.com/pothosware/PothosCore/wiki/Releases
+.. _`contact us`: https://github.com/pothosware/PothosCore/wiki/Support
 
 .. image:: http://i.imgur.com/n7WReFx.png
 
@@ -138,19 +138,19 @@ Project resources
 * `Contributing`_
 * `Helpful links`_
 
-.. _`Project overview`: https://github.com/pothosware/pothos/wiki/Overview
-.. _`Getting started`: https://github.com/pothosware/pothos/wiki/GettingStarted
-.. _`FAQ`: https://github.com/pothosware/pothos/wiki/FAQ
+.. _`Project overview`: https://github.com/pothosware/PothosCore/wiki/Overview
+.. _`Getting started`: https://github.com/pothosware/PothosCore/wiki/GettingStarted
+.. _`FAQ`: https://github.com/pothosware/PothosCore/wiki/FAQ
 .. _`Video screencasts`: https://www.youtube.com/channel/UCmI5j5Y2i1aK4jvlIwzOu8g
-.. _`Demo applications`: https://github.com/pothosware/pothos-demos/wiki
-.. _`Features summary`: https://github.com/pothosware/pothos/wiki/Features
+.. _`Demo applications`: https://github.com/pothosware/PothosDemos/wiki
+.. _`Features summary`: https://github.com/pothosware/PothosCore/wiki/Features
 .. _`Developer blog`: http://www.joshknows.com/blog
-.. _`Versioned releases`: https://github.com/pothosware/pothos/wiki/Releases
-.. _`Binary downloads`: https://github.com/pothosware/pothos/wiki/Downloads
-.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Versioned releases`: https://github.com/pothosware/PothosCore/wiki/Releases
+.. _`Binary downloads`: https://github.com/pothosware/PothosCore/wiki/Downloads
+.. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Contract services`: http://pothosware.com/#services
-.. _`Contributing`: https://github.com/pothosware/pothos/wiki/Contributing
-.. _`Helpful links`: https://github.com/pothosware/pothos/wiki/Links
+.. _`Contributing`: https://github.com/pothosware/PothosCore/wiki/Contributing
+.. _`Helpful links`: https://github.com/pothosware/PothosCore/wiki/Links
 
 ================================================
 `Documentation`_
@@ -166,16 +166,16 @@ Project resources
 * `Create processing blocks in Python`_ with this example from the pothos-python wiki.
 * `Extend serialization support`_ for custom data structures to traverse network boundaries.
 
-.. _`Pothos GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
-.. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
-.. _`Pothos Filter Tutorial`: https://github.com/pothosware/pothos-comms/wiki/FilterTutorial
-.. _`Scheduler explained`: https://github.com/pothosware/pothos/wiki/SchedulerExplained
-.. _`PothosUtil Guide`: https://github.com/pothosware/pothos/wiki/PothosUtilGuide
-.. _`Documentation`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide
-.. _`Blocks Coding Guide`: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide
-.. _`create processing blocks in Python`: https://github.com/pothosware/pothos-python/wiki#a-simple-example
+.. _`Pothos GUI tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
+.. _`Pothos SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
+.. _`Pothos Filter Tutorial`: https://github.com/pothosware/PothosComms/wiki/FilterTutorial
+.. _`Scheduler explained`: https://github.com/pothosware/PothosCore/wiki/SchedulerExplained
+.. _`PothosUtil Guide`: https://github.com/pothosware/PothosCore/wiki/PothosUtilGuide
+.. _`Documentation`: https://github.com/pothosware/PothosCore/wiki/BlocksCodingGuide
+.. _`Blocks Coding Guide`: https://github.com/pothosware/PothosCore/wiki/BlocksCodingGuide
+.. _`create processing blocks in Python`: https://github.com/pothosware/PothosPython/wiki#a-simple-example
 .. _`Doxygen generated documentation`: http://pothosware.github.io/pothos/doxygen/
-.. _`Extend serialization support`: https://github.com/pothosware/pothos/wiki/ExtendingSerialization
+.. _`Extend serialization support`: https://github.com/pothosware/PothosCore/wiki/ExtendingSerialization
 
 ================================================
 `Project feedback`_
@@ -186,6 +186,6 @@ Found a bug? Having trouble? Would a particular feature make your life easier?
 Please feel free to `contact us`_ or use the issue tracker for the `relevant toolkit`_.
 If possible, please tell us how you are using Pothos, we would love to hear it.
 
-.. _`contact us`: https://github.com/pothosware/pothos/wiki/Support
-.. _`Project feedback`: https://github.com/pothosware/pothos/wiki/Support
+.. _`contact us`: https://github.com/pothosware/PothosCore/wiki/Support
+.. _`Project feedback`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`relevant toolkit`: https://github.com/pothosware

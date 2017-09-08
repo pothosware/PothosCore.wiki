@@ -149,7 +149,7 @@ must be either remote proxies in the same environment,
 or registered with the `serialization library`_.
 We provide serialization for most native data types and containers.
 
-.. _`serialization library`: https://github.com/pothosware/pothos/wiki/ExtendingSerialization
+.. _`serialization library`: https://github.com/pothosware/PothosCore/wiki/ExtendingSerialization
 
 ^^^^^^^^^^^^^^^^^^^^^^
 Language support

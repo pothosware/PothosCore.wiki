@@ -92,7 +92,7 @@ that enables the crossing of network and even programming language boundaries ap
 A user's IP is compiled into a module and installed on the target system:
 Its immediately available for remote access, immediately available in any language supported by the bindings.
 
-* Read more here: https://github.com/pothosware/pothos/wiki/RemoteControlGuide
+* Read more here: https://github.com/pothosware/PothosCore/wiki/RemoteControlGuide
 
 **Scheduler direct memory access**
 
@@ -101,7 +101,7 @@ This flexibility enables the integration of DMA devices such as graphics cards, 
 
 In addition, non-mutating blocks can be made that simply move the data from an input to an output without copying it. This enables for example, lightweight decision-based routing blocks, or blocks that seamlessly move data between messaging and stream domains.
 
-* Read more here: https://github.com/pothosware/pothos/wiki/BlocksCodingGuide#buffer-resource-api-dma
+* Read more here: https://github.com/pothosware/PothosCore/wiki/BlocksCodingGuide#buffer-resource-api-dma
 
 **Feature complete GUI**
 
@@ -112,7 +112,7 @@ for designing and deploying topologies,
 and for monitoring, measuring, and calibrating designs.
 For example: Sit at your "big" computer and deploy all or part of your design to an embedded arm board and measure the performance.
 
-* Read more here: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+* Read more here: https://github.com/pothosware/PothosFlow/wiki/Tutorial
 
 **Friendly licensing**
 
@@ -120,4 +120,4 @@ The Pothos framework is released under the a very permissive license (BSL 1.0).
 We don't want to restrict anyone from using Pothos in any way.
 Users have complete freedom to license their blocks and designs as they see fit.
 
-.. _`ecosystem of many`: https://github.com/pothosware/pothos/wiki/Links#data-flow-projects
+.. _`ecosystem of many`: https://github.com/pothosware/PothosCore/wiki/Links#data-flow-projects

@@ -115,7 +115,7 @@ Running a proxy server
 The proxy server is used for the remote topology feature to interact with object on a remote host.
 You can read more about the proxy server on the `Remote Control Guide`_ wiki page.
 
-.. _`Remote Control Guide`: https://github.com/pothosware/pothos/wiki/RemoteControlGuide
+.. _`Remote Control Guide`: https://github.com/pothosware/PothosCore/wiki/RemoteControlGuide
 
 Spawn the proxy server on the default port, bind to all interfaces:
 ::
@@ -249,4 +249,4 @@ Or specify a plugin registry CPP source:
 
     PothosUtil --doc-parse source1.hpp source2.cpp --output=/tmp/pluginDocs.cpp
 
-.. _`Block Description Markup`: https://github.com/pothosware/pothos/wiki/BlockDescriptionMarkup
+.. _`Block Description Markup`: https://github.com/pothosware/PothosCore/wiki/BlockDescriptionMarkup

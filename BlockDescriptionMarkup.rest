@@ -57,7 +57,7 @@ When not specified, the entry widget for a given property will appear as a line 
 ComboBox
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_combobox.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_combobox.png
 
 ::
 
@@ -76,7 +76,7 @@ When editable is true, the ComboBox can be edited by the user to provide additio
 SpinBox
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_spinbox.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_spinbox.png
 
 ::
 
@@ -90,7 +90,7 @@ When not specified, the minimum and maximum use the full signed integer range.
 DoubleSpinBox
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_doublespinbox.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_doublespinbox.png
 
 ::
 
@@ -105,7 +105,7 @@ and decimals controls the displayable precision of the floating-point number.
 StringEntry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_stringentry.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_stringentry.png
 
 ::
 
@@ -117,7 +117,7 @@ The StringEntry widget allows the user to edit a string-type parameter without e
 FileEntry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_fileentry.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_fileentry.png
 
 ::
 
@@ -131,7 +131,7 @@ Required parameters: mode=save or mode=open to control the type of file dialog.
 LineEdit
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_lineedit.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_lineedit.png
 
 ::
 
@@ -144,7 +144,7 @@ This is the default widget when the user does not specify the *widget* field or 
 DTypeChooser
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_dtypechooser.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_dtypechooser.png
 
 ::
 
@@ -166,7 +166,7 @@ Simply specify keyName=1 to enable the types associated with the key.
 ToggleSwitch
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_toggleswitch.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_toggleswitch.png
 
 ::
 
@@ -181,7 +181,7 @@ and only two boolean (true/false) options are specified.
 ToggleButton
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_togglebutton.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_togglebutton.png
 
 ::
 
@@ -194,7 +194,7 @@ Use the on and off keywords to set the appropriate label for the button in its d
 CheckBox
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/bdm_checkbox.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/bdm_checkbox.png
 
 ::
 

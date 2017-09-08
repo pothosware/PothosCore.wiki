@@ -8,7 +8,7 @@ Some of its prominent features are the network-distributed topologies,
 minimal-boilerplate for creating new processing blocks, and buffer management techniques.
 Read more on the `features page`_.
 
-.. _`features page`: https://github.com/pothosware/pothos/wiki/Features
+.. _`features page`: https://github.com/pothosware/PothosCore/wiki/Features
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Graphical tools
@@ -19,7 +19,7 @@ Some prominent features of the GUI are live evaluation, live topology reconfigur
 support for networked topologies, and embedded widgets and plotters.
 Learn more on the `GUI tutorial`_.
 
-.. _`GUI tutorial`: https://github.com/pothosware/pothos-gui/wiki/Tutorial
+.. _`GUI tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Add-on toolkits
@@ -30,7 +30,7 @@ Toolkits add processing blocks, widgets, plotters, device support,
 and language bindings to the Pothos environment.
 A list of offcial toolkits can be found on the `components map`_.
 
-.. _`components map`: https://github.com/pothosware/pothos/wiki/ComponentsMap
+.. _`components map`: https://github.com/pothosware/PothosCore/wiki/ComponentsMap
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 SDR support
@@ -64,11 +64,11 @@ and several toolkits with signal processing blocks.
   These plotters can be used from within the Pothos GUI tool
   or instantiated in an external application.
 
-.. _`pothos-sdr toolkit`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`pothos-sdr toolkit`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Soapy SDR`: https://github.com/pothosware/SoapySDR/wiki
 .. _`GNU Radio support toolkit`: https://github.com/pothosware/gr-pothos/wiki
-.. _`pothos-blocks toolkit`: https://github.com/pothosware/pothos-blocks/wiki
-.. _`pothos-widgets toolkit`: https://github.com/pothosware/pothos-widgets/wiki
+.. _`pothos-blocks toolkit`: https://github.com/pothosware/PothosBlocks/wiki
+.. _`pothos-widgets toolkit`: https://github.com/pothosware/PothosWidgets/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Getting started
@@ -76,4 +76,4 @@ Getting started
 
 Get the Pothos development environment up and running with the `getting started guide`_.
 
-.. _`getting started guide`: https://github.com/pothosware/pothos/wiki/GettingStarted
+.. _`getting started guide`: https://github.com/pothosware/PothosCore/wiki/GettingStarted

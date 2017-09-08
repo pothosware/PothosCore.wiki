@@ -2,7 +2,7 @@
 `Pothos users' group`_
 ================================================
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/email.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/email.png
 
 The Pothos users' group is for announcements, public discussions, and software support.
 The group is public, but you will have to join first to create and reply to posts.
@@ -18,7 +18,7 @@ Or simply subscribe for regular announcements about features and releases.
 IRC chat on freenode.net
 ================================================
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/chat.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/chat.png
 
 Visit the `#pothos on freenode.net`_ for help, discussions, announcements, and playful banter.
 
@@ -28,7 +28,7 @@ Visit the `#pothos on freenode.net`_ for help, discussions, announcements, and p
 Follow us on twitter
 ================================================
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/twitter.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/twitter.png
 
 Follow us on twitter `@pothosware`_ to get announcements and updates about development.
 
@@ -38,7 +38,7 @@ Follow us on twitter `@pothosware`_ to get announcements and updates about devel
 Create an issue in the tracker
 ================================================
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos/images/github.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/github.png
 
 Found a bug? Have a feature request?
 The issue trackers are open to the public and should be used
