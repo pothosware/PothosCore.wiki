@@ -48,6 +48,12 @@ Project status
 .. _`Release tag 0.5 available`: https://github.com/pothosware/PothosCore/wiki/Releases
 
 ================================================
+Ecosystem graph
+================================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/dependencies.png
+
+================================================
 Available toolkits
 ================================================
 
