@@ -95,12 +95,12 @@ Get the source code
 ::
 
     #git clone with recursive submodule checkout
-    git clone --recursive https://github.com/pothosware/pothos.git
+    git clone --recursive https://github.com/pothosware/PothosCore.git
 
 **Update from an existing checkout**
 ::
 
-    cd pothos
+    cd PothosCore
 
     #update to latest master branch
     git pull origin master
@@ -129,7 +129,7 @@ Unix instructions
     sudo make install
     sudo ldconfig #needed on debian systems
     PothosUtil --self-tests
-    PothosGui
+    PothosFlow #launches GUI designer
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows instructions
@@ -145,7 +145,7 @@ After configuring with CMake open a Visual studio development terminal and run:
 
 * add C:\\Program Files\\Pothos to the %PATH%
 * open cmd and run PothosUtil.exe --self-tests
-* open cmd and run PothosGui.exe
+* open cmd and run PothosFlow.exe
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Environment variables
