@@ -374,7 +374,6 @@ JSON Overlays
 JSON Overlays are a markup provided by the block to dynamically alter parameter widgets in the GUI.
 Overlays work by overwriting the fields for an existing parameter,
 and the block's parameter dialog will replace the widget to match.
-
 Some uses for JSON overlays include:
 
 * Supplying a list of available options for a combo-box
@@ -390,27 +389,28 @@ for options, widgetKwargs, and widgetType replaced with the specified values.
 The parameter will be displayed to the user as a ComboBox with two options.
 
 ::
-{
-    "params": [
-        {
-            "key": "deviceName",
-            "options": [
-                {
-                    "name" : "Option 1",
-                    "value" : "1"
+
+    {
+        "params": [
+            {
+                "key": "deviceName",
+                "options": [
+                    {
+                        "name" : "Option 1",
+                        "value" : "1"
+                    },
+                    {
+                        "name" : "Option 2",
+                        "value" : "2"
+                    }
+                ],
+                "widgetKwargs": {
+                    "editable": true
                 },
-                {
-                    "name" : "Option 2",
-                    "value" : "2"
-                }
-            ],
-            "widgetKwargs": {
-                "editable": true
-            },
-            "widgetType": "ComboBox"
-        }
-    ]
-}
+                "widgetType": "ComboBox"
+            }
+        ]
+    }
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tying overlays into a block
