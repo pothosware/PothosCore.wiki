@@ -365,3 +365,86 @@ The JSON markup is the intermediate format that stores all of the block descript
         ],
         "path" : "/path/in/the/block/registry"
     }
+
+
+-------------------------------------------------------------------------
+JSON Overlays
+-------------------------------------------------------------------------
+
+JSON Overlays are a markup provided by the block to dynamically alter parameter widgets in the GUI.
+Overlays work by overwriting the fields for an existing parameter,
+and the block's parameter dialog will replace the widget to match.
+
+Some uses for JSON overlays include:
+
+* Supplying a list of available options for a combo-box
+* Changing the ranges for a widget based on hardware limits
+* Changing the parameter preview mode or tab association
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Example overlay markup
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+In the example below, the existing deviceName parameter will have fields
+for options, widgetKwargs, and widgetType replaced with the specified values.
+The parameter will be displayed to the user as a ComboBox with two options.
+
+::
+{
+    "params": [
+        {
+            "key": "deviceName",
+            "options": [
+                {
+                    "name" : "Option 1",
+                    "value" : "1"
+                },
+                {
+                    "name" : "Option 2",
+                    "value" : "2"
+                }
+            ],
+            "widgetKwargs": {
+                "editable": true
+            },
+            "widgetType": "ComboBox"
+        }
+    ]
+}
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tying overlays into a block
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To support JSON overlays in a particular block:
+
+* Register the "overlay" call in the constructor of the block
+* Implement the overlay method that returns a JSON string
+
+MyBlock.cpp
+::
+
+    class MyBlock : public Pothos::Block
+    {
+    public:
+        MyBlock(args...)
+        {
+            this->registerCall(this, POTHOS_FCN_TUPLE(MyBlock, overlay));
+        }
+
+        std::string overlay(void)
+        {
+            //return JSON markup here...
+        }
+    };
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+JSON libraries
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Formatting JSON can be done with regular strings or one of the many JSON libraries out there.
+As an example, the PothosAudio blocks use a header-only JSON parser from nlohmann.
+Since this library is a dependency for PothosCore, it should already be installed by default.
+
+* See `AudioBlock::overlay() in AudioBlock.cpp`_ for a simple example of overlays.
+
+.. _`AudioBlock::overlay() in AudioBlock.cpp`: https://github.com/pothosware/PothosAudio/blob/master/AudioBlock.cpp
