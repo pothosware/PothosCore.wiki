@@ -256,7 +256,8 @@ Example:
         auto myBlock = Pothos::BlockRegistry::make("/path/to/my_block", args...);
 
         std::cout << "foo " << myBlock->call<int>("getFoo") << std::endl;
-        myBlock->callVoid("setBar", true");
+        int foo = myBlock->call("getFoo"); //implicit result conversion
+        myBlock->call("setBar", true");
         std::cout << "baz result " << myBlock->call<bool>("doBaz", "hello", 123) << std::endl;
     }
 
@@ -264,7 +265,8 @@ Notes:
 
 * The first argument to call() is the string name of the registered call
 * call<Type>(...) is the templated variant for calls with return types
-* callVoid(...) is the void return variant for calls with no return
+* Or call(...) without the return type can be assigned implicitly to a type
+* Also call(...) without the return type template can be used for void returns
 
 ---------------------------------------------------------------------
 Ports API
