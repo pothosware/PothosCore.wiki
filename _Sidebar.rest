@@ -79,7 +79,7 @@ Documentation
 
 .. _`Scheduler explained`: https://github.com/pothosware/PothosCore/wiki/SchedulerExplained
 .. _`PothosUtil Guide`: https://github.com/pothosware/PothosCore/wiki/PothosUtilGuide
-.. _`Doxygen docs`: http://pothosware.github.io/pothos/doxygen/
+.. _`Doxygen docs`: http://pothosware.github.io/PothosCore/doxygen/
 .. _`Build guide`: https://github.com/pothosware/PothosCore/wiki/BuildGuide
 .. _`GUI Tutorial`: https://github.com/pothosware/PothosFlow/wiki/Tutorial
 .. _`SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
