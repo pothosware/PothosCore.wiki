@@ -58,3 +58,13 @@ However, if you still need to contact the maintainer privately or for business r
 please click here: http://pothosware.com/#contact
 
 .. _`Contact the maintainer`: http://pothosware.com/#contact
+
+================================================
+`Support the maintainer`_
+================================================
+
+Enjoying the software?
+Its takes a lot of volunteer effort to maintain the software projects and packaging needed for Pothos and SoapySDR.
+If you appreciate the effort, or are using this software commercially, please consider donating: http://pothosware.com/#donate
+
+.. _`Support the maintainer`: http://pothosware.com/#donate
