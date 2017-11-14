@@ -37,7 +37,7 @@ Follow us on twitter `@pothosware`_ to get announcements and updates about devel
 .. _`@pothosware`: https://twitter.com/pothosware
 
 ================================================
-Create an issue in the tracker
+Create an issue on github
 ================================================
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/github.png
