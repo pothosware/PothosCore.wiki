@@ -370,7 +370,7 @@ Reading and consuming
         auto inputPort0 = this->input(0);
 
         //get a pointer to the input buffer as floats
-        auto inputBuffer0 = inputPort0->buffer().as<const float *>();
+        const float *inputBuffer0 = inputPort0->buffer();
 
         //how many elements are in this buffer?
         const size_t numElems = inputPort0->elements();
@@ -406,7 +406,7 @@ Writing and producing
         auto outputPort0 = this->output(0);
 
         //get a pointer to the output buffer as floats
-        auto outputBuffer0 = outputPort0->buffer().as<float *>();
+        float *outputBuffer0 = outputPort0->buffer();
 
         //how many elements are in this buffer?
         const size_t numElems = outputPort0->elements();
@@ -526,7 +526,7 @@ Examples:
         auto outputPort0 = this->output(0);
 
         //post a label "hello" to element0
-        outputPort0->postLabel(Pothos::Label("testLabel", "hello", 0));
+        outputPort0->postLabel("testLabel", "hello", 0);
 
         //post a label "world" to element1
         Pothos::Label label1("testLabel", "world", 1);
@@ -538,6 +538,9 @@ Examples:
         label2.index = 2;
         label2.data = Pothos::Object(42);
         outputPort0->postLabel(label2);
+
+        //or with move semantics (invalidates label2)
+        outputPort0->postLabel(std::move(label2));
 
         //TODO load the buffer elements
         outputPort0->produce(numElems);
@@ -660,6 +663,9 @@ Examples:
         //posting an opaque object
         Pothos::Object msg2("Hello World");
         outputPort0->postMessage(msg2);
+
+        //or with move semantics (invalidates msg2)
+        outputPort0->postMessage(std::move(msg2));
     }
 
 Notes:
@@ -959,7 +965,7 @@ Emitting a signal as an output message:
 
         //emit the signal's argument vector
         auto signalPort = this->input("mySignalPort");
-        signalPort->postMessage(args);
+        signalPort->postMessage(std::move(args));
     }
 
 ---------------------------------------------------------------------
