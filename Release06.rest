@@ -107,17 +107,17 @@ New move syntax:
 
     //buffer should be considered invalid here
 
-* Note0: Actually copying a BufferChunk is not a big deal;
-A BufferChunk merely holds a reference to a buffer,
-along with address offset and length.
-So copying a BufferChunk is a not a memory copy,
-its just copying few numbers and incrementing a reference count.
+* **Note0:** Actually copying a BufferChunk is not a big deal;
+  A BufferChunk merely holds a reference to a buffer,
+  along with address offset and length.
+  So copying a BufferChunk is a not a memory copy,
+  its just copying few numbers and incrementing a reference count.
 
-* Note1: Notice how consume uses the buffer's length?
-In the second example, consume must come before the move
-because the buffer's length will not be valid after the move.
-However, if the number of bytes to consume was saved
-in another variable, consume itself can be in any order.
+* **Note1:** Notice how consume uses the buffer's length?
+  In the second example, consume must come before the move
+  because the buffer's length will not be valid after the move.
+  However, if the number of bytes to consume was saved
+  in another variable, consume itself can be in any order.
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Message emplacement
