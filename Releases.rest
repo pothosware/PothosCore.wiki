@@ -31,6 +31,18 @@ Click on one of the changelogs below to see the changes for a given project.
 .. _`Pothos Widgets Toolkit`: https://github.com/pothosware/PothosWidgets/blob/master/Changelog.txt
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Release notes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+As the project grows and moves through API changes and features,
+we will try to document higher level changes in a wiki format,
+which is higher-level compared to individual project changelogs.
+
+* `Release notes for version 0.6`_
+
+.. _`Release notes for version 0.6`: https://github.com/pothosware/PothosCore/wiki/Release06
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Binary installers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -44,11 +56,3 @@ Versioned releases
 * Versioned releases of the Pothos framework: https://github.com/pothosware/PothosCore/releases
 * Accompanying doxygen documentation: https://pothosware.github.io/pothos/doxygen/
 * Individual toolkits have their own version version numbers.
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Release notes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-* `Release notes for API version 0.6`_
-
-.. _`Release notes for API version 0.6`: https://github.com/pothosware/PothosCore/wiki/Release06
