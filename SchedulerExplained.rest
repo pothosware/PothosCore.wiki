@@ -175,7 +175,7 @@ This buffer manager can be installed into the output port of the DMA source bloc
 
 Examples of projects with custom buffer managers for DMA drivers:
 
-* https://github.com/pothosware/pothos-zynq/wiki
+* https://github.com/pothosware/PothosZynq/wiki
 * https://github.com/pothosware/PothosOpenCL/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -187,6 +187,6 @@ The buffer accumulator is not an ordinary queue.
 It handles reassembly of contiguous chunks of memory,
 and deals with the memory wrap-around from the circular buffer.
 
-The goal is to provide the biggest contigious memory regions possible for the consumer.
+The goal is to provide the biggest contiguous memory regions possible for the consumer.
 For example, if two buffer arrive into the queue and the second buffer starts where the last buffer ends, they are logically part of a larger contiguous piece of available memory.
 The buffer accumulator will store a single larger buffer to present to the block.
