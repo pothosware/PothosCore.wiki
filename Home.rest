@@ -82,8 +82,8 @@ Available toolkits
 .. _`OpenCL support`: https://github.com/pothosware/PothosOpenCL/wiki
 .. _`SDR devices`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Audio devices`: https://github.com/pothosware/PothosAudio/wiki
-.. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
-.. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
+.. _`FPGA support`: https://github.com/pothosware/PothosFPGA/wiki
+.. _`Zynq support`: https://github.com/pothosware/PothosZynq/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`BTLE demo blocks`: https://github.com/DesignSparkrs/sdr-ble-demo/blob/master/README.md
 
@@ -180,7 +180,7 @@ Project resources
 .. _`Documentation`: https://github.com/pothosware/PothosCore/wiki/BlocksCodingGuide
 .. _`Blocks Coding Guide`: https://github.com/pothosware/PothosCore/wiki/BlocksCodingGuide
 .. _`create processing blocks in Python`: https://github.com/pothosware/PothosPython/wiki#a-simple-example
-.. _`Doxygen generated documentation`: http://pothosware.github.io/pothos/doxygen/
+.. _`Doxygen generated documentation`: http://pothosware.github.io/PothosCore/doxygen/
 .. _`Extend serialization support`: https://github.com/pothosware/PothosCore/wiki/ExtendingSerialization
 
 ================================================

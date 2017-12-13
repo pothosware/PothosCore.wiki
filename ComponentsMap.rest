@@ -59,8 +59,8 @@
 .. _`GNURadio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`SDR support`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Audio support`: https://github.com/pothosware/PothosAudio/wiki
-.. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
-.. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
+.. _`FPGA support`: https://github.com/pothosware/PothosFPGA/wiki
+.. _`Zynq support`: https://github.com/pothosware/PothosZynq/wiki
 .. _`muparserX evaluator`: http://articles.beltoforion.de/article.php?a=muparserx
 .. _`Poco framework`: http://pocoproject.org/
 .. _`Qwt plotter library`: http://qwt.sourceforge.net/

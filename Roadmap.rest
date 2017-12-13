@@ -43,7 +43,7 @@ Pothos FPGA project
   This also implies automatic GPP ingress and outgress when FPGA blocks
   from the `Pothos FPGA project`_ are connected to GPP blocks.
 
-.. _`Pothos FPGA project`: https://github.com/pothosware/pothos-fpga/wiki
+.. _`Pothos FPGA project`: https://github.com/pothosware/PothosFPGA/wiki
 
 --------------------
 Zynq demo

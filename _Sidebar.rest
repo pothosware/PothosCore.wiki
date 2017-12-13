@@ -122,8 +122,8 @@ Toolkits
 .. _`SDR devices`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`IIO devices`: https://github.com/pothosware/PothosIIO/wiki
 .. _`Audio devices`: https://github.com/pothosware/PothosAudio/wiki
-.. _`FPGA support`: https://github.com/pothosware/pothos-fpga/wiki
-.. _`Zynq support`: https://github.com/pothosware/pothos-zynq/wiki
+.. _`FPGA support`: https://github.com/pothosware/PothosFPGA/wiki
+.. _`Zynq support`: https://github.com/pothosware/PothosZynq/wiki
 .. _`GNU Radio support`: https://github.com/pothosware/gr-pothos/wiki
 .. _`BTLE demo blocks`: https://github.com/DesignSparkrs/sdr-ble-demo/blob/master/README.md
 .. _`LoRa demo blocks`: https://github.com/myriadrf/LoRa-SDR/blob/master/README.md

@@ -54,5 +54,5 @@ Versioned releases
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Versioned releases of the Pothos framework: https://github.com/pothosware/PothosCore/releases
-* Accompanying doxygen documentation: https://pothosware.github.io/pothos/doxygen/
+* Accompanying doxygen documentation: https://pothosware.github.io/PothosCore/doxygen/
 * Individual toolkits have their own version version numbers.
