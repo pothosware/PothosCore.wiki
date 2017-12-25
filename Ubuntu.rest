@@ -10,7 +10,7 @@ Soapy SDR and a slew of hardware support drivers are provided by the `MyriadRF S
 The PPAs support the following Ubuntu releases:
 
 * Xenial (16.04 LTS)
-* Zesty (17.04 current)
+* Artful (17.10 current)
 
 .. _`Pothosware Framework PPA`: https://launchpad.net/~pothosware/+archive/ubuntu/framework/+packages
 .. _`MyriadRF SDR Drivers PPA`: https://launchpad.net/~myriadrf/+archive/ubuntu/drivers/+packages
@@ -114,7 +114,6 @@ Install Soapy SDR support drivers for your hardware:
     sudo apt-get install airspy soapysdr-module-airspy
 
 
-
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Testing the installation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -127,7 +126,7 @@ Open a terminal and run:
     SoapySDRUtil --info
 
     #run the design GUI -- there should also be a menu shortcut
-    PothosGui
+    PothosFlow
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Development environment

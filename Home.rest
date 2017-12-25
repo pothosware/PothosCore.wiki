@@ -29,7 +29,7 @@ Project status
 
 * Checkout the `pothos-users forum`_
 * Checkout the `examples & demos`_
-* `Release tag 0.5 available`_
+* `Release tag 0.6 available`_
 * `Added PothosLiquidDSP`_
 * `Added Pothos-IIO`_
 * `New archive support`_
@@ -45,7 +45,7 @@ Project status
 .. _`New GUI connection work`: http://www.joshknows.com/blog/73/InlineEventPortsForPothosGui
 .. _`LoRa modem demo blog`: https://myriadrf.org/blog/lora-modem-limesdr/
 .. _`BTLE control demo blog`: http://www.rs-online.com/designspark/electronics/eng/blog/an-intel-powered-wireless-multi-tool-for-the-iot-part-2
-.. _`Release tag 0.5 available`: https://github.com/pothosware/PothosCore/wiki/Releases
+.. _`Release tag 0.6 available`: https://github.com/pothosware/PothosCore/wiki/Releases
 
 ================================================
 Ecosystem graph
