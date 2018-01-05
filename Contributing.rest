@@ -10,8 +10,8 @@ and submodules for the core tookits (blocks, gui, widgets...)
 Use the top level repository for framework development
 and clone the appropriate submodule for toolkit development.
 
-* Core framework: https://github.com/pothosware/pothos
-* Various toolkits: https://github.com/pothosware/ (pothos-*)
+* Core framework: https://github.com/pothosware/PothosCore
+* Various toolkits: https://github.com/pothosware/ (Pothos*)
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Issue tracking
