@@ -68,7 +68,7 @@ Install Soapy SDR runtime and utility packages:
 ::
 
     #soapy sdr runtime and utilities
-    sudo apt-get install soapysdr
+    sudo apt-get install soapysdr #renamed soapysdr-tools in official ubuntu repo
 
     #python language bindings
     sudo apt-get install python-soapysdr python-numpy
