@@ -24,6 +24,8 @@ IRC chat on freenode.net
 
 Visit the `#pothos on freenode.net`_ for help, discussions, announcements, and playful banter.
 
+**Note:** Due to huge spam issues, you will need to have a registered account to join the channel. Sorry!
+
 .. _`#pothos on freenode.net`: https://kiwiirc.com/client/irc.freenode.net/#pothos
 
 ================================================
