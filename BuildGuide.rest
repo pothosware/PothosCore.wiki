@@ -55,6 +55,20 @@ you may still want to install some of the build dependencies from our PPA:
     sudo apt-get install libsoapysdr-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Fedora
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://icons-for-free.com/free-icons/png/64/395212.png
+
+Some packages are optional based on required features:
+::
+
+    sudo dnf -y install cmake g++ numactl-devel \
+        python3 python3-numpy \
+        qt5-qtbase-devel qt5-qtsvg-devel qwt-qt5-devel \
+        portaudio-devel-19 jack-audio-connection-kit-devel graphviz
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
