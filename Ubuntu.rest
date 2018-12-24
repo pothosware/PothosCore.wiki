@@ -10,7 +10,8 @@ Soapy SDR and a slew of hardware support drivers are provided by the `MyriadRF S
 The PPAs support the following Ubuntu releases:
 
 * Xenial (16.04 LTS)
-* Artful (17.10 current)
+* Bionic (18.04 LTS)
+* Cosmic (18.10 current)
 
 .. _`Pothosware Framework PPA`: https://launchpad.net/~pothosware/+archive/ubuntu/framework/+packages
 .. _`MyriadRF SDR Drivers PPA`: https://launchpad.net/~myriadrf/+archive/ubuntu/drivers/+packages
@@ -68,7 +69,7 @@ Install Soapy SDR runtime and utility packages:
 ::
 
     #soapy sdr runtime and utilities
-    sudo apt-get install soapysdr #renamed soapysdr-tools in official ubuntu repo
+    sudo apt-get install soapysdr-tools
 
     #python language bindings
     sudo apt-get install python-soapysdr python-numpy
