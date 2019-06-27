@@ -102,9 +102,6 @@ Install Soapy SDR support drivers for your hardware:
     #usrp support:
     sudo apt-get install uhd-host uhd-soapysdr soapysdr-module-uhd
 
-    #umtrx support:
-    sudo apt-get install umtrx uhd-host uhd-soapysdr soapysdr-module-uhd
-
     #miri SDR support:
     sudo apt-get install miri-sdr soapysdr-module-mirisdr
 
