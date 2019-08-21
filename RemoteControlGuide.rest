@@ -5,14 +5,14 @@ Introduction
 ---------------------------------------------------------------------
 
 The remote control guide explains how to use Pothos to operate on a remote environment.
-Pothos can speak to can RPC server to instantiate and interact with remote objects.
+Pothos can speak to an RPC server to instantiate and interact with remote objects.
 This includes creating remote processing blocks that can be connected together in a topology.
 The topology automatically creates input and output sockets to connect flows of blocks that cross over network boundaries.
 
-In fact, the RPC isnt just used to distributing across hosts, but interprocess as well.
+In fact, the RPC isn't just used to distributing across hosts, but interprocess as well.
 The graphical tools make considerable use of this feature,
 as blocks are automatically instantiated in a separate process so their
-segfaults, aborts, and other such bugs wont cause the GUI to crash.
+segfaults, aborts, and other such bugs won't cause the GUI to crash.
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Proxy server
@@ -22,7 +22,7 @@ The proxy server is an application that must be executed on the remote host.
 Once the server is active, a client can connect and interact with RPC objects.
 To avoid crashing the server, clients connect to the server
 and then automatically spawn another server to actually interact with.
-Its the second server which will susceptible to crashing when buggy objects are instantiated.
+It is the second server which is susceptible to crashing when buggy objects are instantiated.
 
 Spawn the proxy server on the default port, bind to all interfaces:
 ::
@@ -39,34 +39,34 @@ Limitations
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 The proxy server only works well in local network environments that are not heavily firewalled.
-It makes assumptions that the client can access the server on the specicied port,
+It makes assumptions that the client can access the server on the specified port,
 and that server can spawn additional servers on automatically chosen ports
 which must also be available to the client over the network connection.
 
 Also, there is a similar assumption for the remote topology flows.
 The sockets created to cross network boundaries use automatic port allocation.
 Further, the server socket for the data flow may be created on the flow source or flow sink side.
-So there really needs to be unrestricted network access bewteen any two hosts in the data flow.
+So there really needs to be unrestricted network access between any two hosts in the data flow.
 This is usually not a problem for a beowulf cluster type of situation.
 
 ---------------------------------------------------------------------
 Proxy environments
 ---------------------------------------------------------------------
 
-The proxy API and proxy environment provide a RPC-like interface.
+The proxy API and proxy environment provide an RPC-like interface.
 An environment is an entry point for creating proxy objects,
 usually for accessing classes to construct objects within that environment.
 An environment could be local or remote, it could be for native C++ code,
-or for high level languages like Python or Java.
+or for high-level languages like Python or Java.
 
 ^^^^^^^^^^^^^^^^^^^^^^
 Native objects
 ^^^^^^^^^^^^^^^^^^^^^^
 
 Users can construct and make calls on native C++ objects through the proxy interface.
-To make a class, class instances, and functions calls available,
+To make a class, class instances, and methods available,
 classes are exported into the proxy system using Pothos::ManagedClass.
-Its typical to find a ManagedClass description at the bottom of a 
+It is typical to find a ManagedClass description at the bottom of a 
 C++ file in the pothos.
 
 Register FooBar with ManagedClass in a C++ file:
@@ -173,7 +173,7 @@ Language bindings
 ^^^^^^^^^^^^^^^^^^^^^^
 
 Language bindings are different than language support.
-They allow the high level language to call into the C++ proxy API.
+They allow the high-level language to call into the C++ proxy API.
 As of writing this wiki page, there are Python bindings to make
 a Pythonic block API for users who want to write processing IP in python.
 
@@ -200,9 +200,9 @@ We provide converters for most native data types and containers.
 Overhead notes
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-It should go without saying that there is overhead associated with using the proxy interface.
-Even when the objects are local and native C++, its still more work than a simple function call.
+It should go without saying that there is an overhead associated with using the proxy interface.
+Even when the objects are local and native C++, it is still more work than a simple function call.
 The interface is a trade-off to increase flexibility at the expense of added complexity.
 That being said, the practical use of the proxy RPC environment stuff is to
-remote deploy and configure processing IP.
+remotely deploy and configure processing IP.
 It does not play an active role in the data flows themselves.
