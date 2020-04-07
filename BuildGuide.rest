@@ -46,7 +46,7 @@ you may still want to install some of the build dependencies from our PPA:
     sudo apt-get install \
         libpoco-dev \
         libspuce-dev \
-        nlohmann-json-dev \
+        nlohmann-json-dev \ #nlohmann-json3-dev on 20.04 lts
         libmuparserx-dev
 
     #pre-packaged Soapy SDR development files
