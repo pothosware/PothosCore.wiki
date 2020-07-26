@@ -63,6 +63,7 @@
 .. _`Audio support`: https://github.com/pothosware/PothosAudio/wiki
 .. _`FPGA support`: https://github.com/pothosware/PothosFPGA/wiki
 .. _`Zynq support`: https://github.com/pothosware/PothosZynq/wiki
+.. _`GPU support`: https://github.com/pothosware/PothosGPU/wiki
 .. _`muparserX evaluator`: http://articles.beltoforion.de/article.php?a=muparserx
 .. _`Poco framework`: http://pocoproject.org/
 .. _`Qwt plotter library`: http://qwt.sourceforge.net/
