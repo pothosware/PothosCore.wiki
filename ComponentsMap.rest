@@ -39,7 +39,7 @@
 +------------------------------------------------+----------------------------------------------------------------------------------------------------+
 | `Qwt plotter library`_                         | .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/qt_small.png        |
 +------------------------------------------------+----------------------------------------------------------------------------------------------------+
-| `muparserX evaluator`_                         | .. image:: http://articles.beltoforion.de/en/muparserx/images/ok.png                               |
+| `muparserX evaluator`_                         | .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/muparserx_small.png +
 +------------------------------------------------+----------------------------------------------------------------------------------------------------+
 | `Spuce filter designer`_                       |.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/audiofilter_small.png|
 +------------------------------------------------+----------------------------------------------------------------------------------------------------+
