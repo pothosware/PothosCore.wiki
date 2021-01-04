@@ -90,12 +90,20 @@ OSX
 
 .. image:: http://i.imgur.com/gLxShgE.jpg
 
+**Install with Homebrew**
+
 **Step 1)** Install Xcode Command Line Tools: https://railsapps.github.io/xcode-command-line-tools.html
 
 **Step 2)** Install Pothos, various toolkits, and dependencies
 with a few simple commands using the `Pothos Homebrew tap`_.
 
 .. _`Pothos Homebrew tap`: https://github.com/pothosware/homebrew-pothos/wiki
+
+**Install with Macports**
+
+```
+sudo port install Pothos
+```
 
 ----
 
