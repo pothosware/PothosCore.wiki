@@ -17,6 +17,18 @@ Or simply subscribe for regular announcements about features and releases.
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
 
 ================================================
+`Pothos slack workspace`_
+================================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/slack.png
+
+The `Pothos slack workspace`_ is open to the community.
+The workspace is used to coordinate development and
+supports github integrations to keep track of support issues.
+
+.. _`Pothos slack workspace' group`: https://pothos.slack.com/join/shared_invite/zt-resyttrl-ok88u7NPhTMOLTd6BXqy2A
+
+================================================
 IRC chat on freenode.net
 ================================================
 
