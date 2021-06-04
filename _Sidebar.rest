@@ -43,7 +43,7 @@ Community
 .. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Pothos users' group`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-users-group
 .. _`Twitter @pothosware`: https://twitter.com/pothosware
-.. _`IRC chat #pothos`: https://github.com/pothosware/PothosCore/wiki/Support#irc-on-liberachat
+.. _`IRC chat #pothos`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-on-liberachat
 .. _`Slack workspace`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-slack-workspace
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Developer blog`: http://www.joshknows.com/blog

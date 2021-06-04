@@ -29,7 +29,7 @@ supports github integrations to keep track of support issues.
 .. _`Pothos slack workspace' group`: https://pothos.slack.com/join/shared_invite/zt-resyttrl-ok88u7NPhTMOLTd6BXqy2A
 
 ================================================
-IRC on libera.chat
+`#pothos on Libera.Chat`_
 ================================================
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/chat.png
