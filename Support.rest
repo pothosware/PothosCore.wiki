@@ -25,20 +25,28 @@ Or simply subscribe for regular announcements about features and releases.
 The Pothos slack workspace is open to the community.
 The workspace is used to coordinate development and
 supports github integrations to keep track of support issues.
-To join, visit the `Pothos slack invite page`_ and enter an email.
+
+* To join, visit the `Pothos slack invite page`_ and enter an email.
+* The #general channel has github integration and IRC chat bridge.
 
 .. _`Pothos slack workspace`: https://pothos.slack.com/
 .. _`Pothos slack invite page`: https://pothos.slack.com/join/shared_invite/zt-resyttrl-ok88u7NPhTMOLTd6BXqy2A
 
 ================================================
-`#pothos on Libera.Chat`_
+`Pothos IRC channel`_
 ================================================
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/chat.png
 
-Visit the `#pothos on Libera.Chat`_ for help, discussions, announcements, and playful banter.
+Visit `Pothos IRC channel`_ on Libera.Chat for help, discussions, announcements, and playful banter.
+The #pothos IRC channel does not requiring registering a user account,
+and guests should be able to join easily through the libera webclient.
 
-.. _`#pothos on Libera.Chat`: https://kiwiirc.com/client/irc.libera.chat/#pothos
+* To join through the browser, visit `Pothos IRC channel`_ on libera and enter a username.
+* Until spam becomes a problem, #pothos does not requiring registering a user account.
+* Note: #pothos has moved from freenode.net to libera.chat due to May 2021 freenode schism.
+
+.. _`Pothos IRC channel`: https://web.libera.chat/#pothos
 
 ================================================
 Follow us on twitter
