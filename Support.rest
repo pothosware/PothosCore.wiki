@@ -22,11 +22,13 @@ Or simply subscribe for regular announcements about features and releases.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosCore/images/slack.png
 
-The `Pothos slack workspace`_ is open to the community.
+The Pothos slack workspace is open to the community.
 The workspace is used to coordinate development and
 supports github integrations to keep track of support issues.
+To join, visit the `Pothos slack invite page`_ and enter an email.
 
-.. _`Pothos slack workspace' group`: https://pothos.slack.com/join/shared_invite/zt-resyttrl-ok88u7NPhTMOLTd6BXqy2A
+.. _`Pothos slack workspace`: https://pothos.slack.com/
+.. _`Pothos slack invite page`: https://pothos.slack.com/join/shared_invite/zt-resyttrl-ok88u7NPhTMOLTd6BXqy2A
 
 ================================================
 `#pothos on Libera.Chat`_
