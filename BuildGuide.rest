@@ -58,7 +58,7 @@ you may still want to install some of the build dependencies from our PPA:
 Fedora
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. image:: http://icons-for-free.com/free-icons/png/64/395212.png
+.. image:: https://upload.wikimedia.org/wikipedia/commons/thumb/archive/3/3f/20091127225232!Fedora_logo.svg/120px-Fedora_logo.svg.png
 
 Some packages are optional based on required features:
 ::
